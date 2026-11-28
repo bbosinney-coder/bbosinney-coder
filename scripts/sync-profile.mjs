@@ -490,8 +490,8 @@ function generateHeroSvg({ username, displayName, bio, avatarDataUri, totalRepos
   const splitIdx = displayName.indexOf("_");
   const nameMarkup =
     splitIdx !== -1
-      ? `${escapeXml(displayName.slice(0, splitIdx))}<tspan class="cursor-blink" fill="#5eead4">_</tspan>${escapeXml(displayName.slice(splitIdx + 1))}`
-      : `${escapeXml(displayName)}<tspan class="cursor-blink" fill="#5eead4">_</tspan>`;
+      ? `${escapeXml(displayName.slice(0, splitIdx))}<tspan class="cursor-blink" fill="#c084fc">_</tspan>${escapeXml(displayName.slice(splitIdx + 1))}`
+      : `${escapeXml(displayName)}<tspan class="cursor-blink" fill="#c084fc">_</tspan>`;
 
   const avatarContent = avatarDataUri
     ? `<image x="68" y="50" width="92" height="92" href="${avatarDataUri}" preserveAspectRatio="xMidYMid slice"/>`
@@ -507,31 +507,31 @@ function generateHeroSvg({ username, displayName, bio, avatarDataUri, totalRepos
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="${escapeXml(displayName)} GitHub Profile Banner">
   <defs>
     <linearGradient id="bgOuter" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b463d"/>
-      <stop offset="48%" stop-color="#0a2e30"/>
-      <stop offset="100%" stop-color="#0f2b3c"/>
+      <stop offset="0%" stop-color="#2b1055"/>
+      <stop offset="48%" stop-color="#1b0f3a"/>
+      <stop offset="100%" stop-color="#14102e"/>
     </linearGradient>
     <linearGradient id="bgInner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#062221" stop-opacity="0.88"/>
-      <stop offset="55%" stop-color="#061b20" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#130926" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#100921" stop-opacity="0.93"/>
+      <stop offset="100%" stop-color="#0d0b1e" stop-opacity="0.93"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.68"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.58"/>
     </linearGradient>
     <radialGradient id="topGlow" cx="35%" cy="0%" r="65%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="bottomGlow" cx="65%" cy="100%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#113837" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#0a2429" stop-opacity="0.88"/>
+      <stop offset="0%" stop-color="#261247" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#160d2e" stop-opacity="0.9"/>
     </linearGradient>
     <filter id="glowDot" x="-100%" y="-100%" width="300%" height="300%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
@@ -585,20 +585,20 @@ function generateHeroSvg({ username, displayName, bio, avatarDataUri, totalRepos
   <rect x="2" y="2" width="896" height="236" rx="18" fill="url(#bottomGlow)" class="ambient-glow"/>
 
   <!-- Inner dark card -->
-  <rect x="26" y="26" width="848" height="184" rx="14" fill="url(#bgInner)" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="26" y="26" width="848" height="184" rx="14" fill="url(#bgInner)" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1"/>
 
   <!-- Decorative signal arc -->
-  <path d="M 185 56 Q 310 38 430 80" fill="none" stroke="#5eead4" stroke-opacity="0.22" stroke-width="1.2"/>
+  <path d="M 185 56 Q 310 38 430 80" fill="none" stroke="#c084fc" stroke-opacity="0.24" stroke-width="1.2"/>
 
   <!-- Live status badge top-right -->
   <g transform="translate(684, 42)">
-    <rect x="0" y="0" width="170" height="26" rx="13" fill="#072726" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1"/>
-    <circle cx="15" cy="13" r="4" fill="#34d399" filter="url(#glowDot)" class="dot-pulse"/>
-    <text x="27" y="17" fill="#99f6e4" font-size="11" font-weight="600" class="mono">${escapeXml(truncate(`ACTIVE: ${currentFocus}`, 20))}</text>
+    <rect x="0" y="0" width="170" height="26" rx="13" fill="#1d0d38" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="15" cy="13" r="4" fill="#c084fc" filter="url(#glowDot)" class="dot-pulse"/>
+    <text x="27" y="17" fill="#e9d5ff" font-size="11" font-weight="600" class="mono">${escapeXml(truncate(`ACTIVE: ${currentFocus}`, 20))}</text>
   </g>
 
   <!-- Avatar Ring -->
-  <circle cx="114" cy="96" r="49" fill="none" stroke="#5eead4" stroke-opacity="0.72" stroke-width="2.5" filter="url(#ringGlow)"/>
+  <circle cx="114" cy="96" r="49" fill="none" stroke="#c084fc" stroke-opacity="0.78" stroke-width="2.5" filter="url(#ringGlow)"/>
   <circle cx="114" cy="96" r="46" fill="#ffffff"/>
 
   <g clip-path="url(#avatarClip)">
@@ -606,33 +606,31 @@ function generateHeroSvg({ username, displayName, bio, avatarDataUri, totalRepos
   </g>
 
   <!-- Handle -->
-  <text x="184" y="68" fill="#5eead4" font-size="16" font-weight="600" letter-spacing="1.2" class="mono">@${escapeXml(username)}</text>
+  <text x="184" y="68" fill="#c084fc" font-size="16" font-weight="600" letter-spacing="1.2" class="mono">@${escapeXml(username)}</text>
 
   <!-- Display Name -->
   <text x="182" y="121" fill="#ffffff" font-size="${nameFontSize}" font-weight="800" letter-spacing="-0.5" class="sans">${nameMarkup}</text>
 
   <!-- Tagline -->
-  <text x="184" y="149" fill="#99f6e4" fill-opacity="0.82" font-size="15.5" font-weight="400" class="sans">${escapeXml(truncate(bio || "Building with code on GitHub.", 68))}</text>
+  <text x="184" y="149" fill="#e9d5ff" fill-opacity="0.82" font-size="15.5" font-weight="400" class="sans">${escapeXml(truncate(bio || "Building with code on GitHub.", 68))}</text>
 
   <!-- Pills -->
   <g class="badge-float-1">
-    <rect x="46" y="164" width="118" height="30" rx="15" fill="url(#pillBg)" stroke="#2dd4bf" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="105" y="184" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle" class="sans">Open Source</text>
+    <rect x="46" y="164" width="118" height="30" rx="15" fill="url(#pillBg)" stroke="#a855f7" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="105" y="184" fill="#f3e8ff" font-size="13" font-weight="600" text-anchor="middle" class="sans">Open Source</text>
   </g>
   <g class="badge-float-2">
-    <rect x="176" y="164" width="118" height="30" rx="15" fill="url(#pillBg)" stroke="#2dd4bf" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="235" y="184" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle" class="sans">${totalReposWorkedOn} Projects</text>
+    <rect x="176" y="164" width="118" height="30" rx="15" fill="url(#pillBg)" stroke="#a855f7" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="235" y="184" fill="#f3e8ff" font-size="13" font-weight="600" text-anchor="middle" class="sans">${totalReposWorkedOn} Projects</text>
   </g>
   <g class="badge-float-3">
-    <rect x="306" y="164" width="104" height="30" rx="15" fill="url(#pillBg)" stroke="#2dd4bf" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="358" y="184" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle" class="sans">Systems</text>
+    <rect x="306" y="164" width="104" height="30" rx="15" fill="url(#pillBg)" stroke="#a855f7" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="358" y="184" fill="#f3e8ff" font-size="13" font-weight="600" text-anchor="middle" class="sans">Systems</text>
   </g>
   <g class="badge-float-4">
-    <rect x="422" y="164" width="132" height="30" rx="15" fill="url(#pillBg)" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="488" y="184" fill="#99f6e4" font-size="12.5" font-weight="600" text-anchor="middle" class="mono">● Auto-Synced</text>
+    <rect x="422" y="164" width="132" height="30" rx="15" fill="url(#pillBg)" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="488" y="184" fill="#e9d5ff" font-size="12.5" font-weight="600" text-anchor="middle" class="mono">● Auto-Synced</text>
   </g>
-
-  <text x="868" y="225" fill="#94a3b8" fill-opacity="0.52" font-size="11" text-anchor="end" class="sans">gitskins.com</text>
 </svg>
 `;
 }
@@ -655,7 +653,7 @@ function generateContributionCitySvg({ username, calendar }) {
 
   const maxCount = Math.max(1, busiestDay.count || 1);
 
-  // Isometric projection matching exact GitSkins Contribution City geometry
+  // Isometric 3D skyline projection
   const originX = 325.0;
   const originY = 118.0;
   const stepWX = 8.4;
@@ -685,23 +683,23 @@ function generateContributionCitySvg({ username, calendar }) {
 
       if (count <= 0 && level <= 0) {
         shapes.push(
-          `    <polygon points="${f(tx)},${f(ty)} ${f(rx)},${f(ry)} ${f(bx)},${f(by)} ${f(lx)},${f(ly)}" fill="#144d47" fill-opacity="0.72" stroke="#0b2f2d" stroke-width="0.65"/>`
+          `    <polygon points="${f(tx)},${f(ty)} ${f(rx)},${f(ry)} ${f(bx)},${f(by)} ${f(lx)},${f(ly)}" fill="#28144a" fill-opacity="0.72" stroke="#160b2b" stroke-width="0.65"/>`
         );
       } else {
         const ratio = Math.min(1, count / maxCount);
         const h = Math.round(10 + Math.pow(ratio, 0.78) * 58);
 
-        let leftFill = "#0d9488";
-        let rightFill = "#115e59";
-        let topFill = "#2dd4bf";
+        let leftFill = "#7c3aed";
+        let rightFill = "#5b21b6";
+        let topFill = "#a855f7";
         if (ratio >= 0.68 || level >= 4) {
-          leftFill = "#2dd4bf";
-          rightFill = "#0d9488";
-          topFill = "#99f6e4";
+          leftFill = "#a855f7";
+          rightFill = "#7e22ce";
+          topFill = "#e9d5ff";
         } else if (ratio >= 0.34 || level >= 3) {
-          leftFill = "#14b8a6";
-          rightFill = "#0f766e";
-          topFill = "#5eead4";
+          leftFill = "#9333ea";
+          rightFill = "#6d28d9";
+          topFill = "#c084fc";
         }
 
         const delay = (((w * 7 + d) % 18) * 0.06).toFixed(2);
@@ -709,9 +707,8 @@ function generateContributionCitySvg({ username, calendar }) {
           ? `<title>${escapeXml(`${cell.date}: ${count} contribution${count === 1 ? "" : "s"}`)}</title>`
           : "";
 
-        // Left face (lx,ly -> bx,by extruded upward by h), Right face (bx,by -> rx,ry extruded upward by h), Roof
         shapes.push(
-          `    <g class="bldg" style="animation-delay:${delay}s">${title}<polygon points="${f(lx)},${f(ly)} ${f(bx)},${f(by)} ${f(bx)},${f(by - h)} ${f(lx)},${f(ly - h)}" fill="${leftFill}" stroke="#072625" stroke-width="0.5"/><polygon points="${f(rx)},${f(ry)} ${f(bx)},${f(by)} ${f(bx)},${f(by - h)} ${f(rx)},${f(ry - h)}" fill="${rightFill}" stroke="#072625" stroke-width="0.5"/><polygon points="${f(tx)},${f(ty - h)} ${f(rx)},${f(ry - h)} ${f(bx)},${f(by - h)} ${f(lx)},${f(ly - h)}" fill="${topFill}" stroke="#0d3b38" stroke-width="0.45"/></g>`
+          `    <g class="bldg" style="animation-delay:${delay}s">${title}<polygon points="${f(lx)},${f(ly)} ${f(bx)},${f(by)} ${f(bx)},${f(by - h)} ${f(lx)},${f(ly - h)}" fill="${leftFill}" stroke="#190b2e" stroke-width="0.5"/><polygon points="${f(rx)},${f(ry)} ${f(bx)},${f(by)} ${f(bx)},${f(by - h)} ${f(rx)},${f(ry - h)}" fill="${rightFill}" stroke="#190b2e" stroke-width="0.5"/><polygon points="${f(tx)},${f(ty - h)} ${f(rx)},${f(ry - h)} ${f(bx)},${f(by - h)} ${f(lx)},${f(ly - h)}" fill="${topFill}" stroke="#3b176b" stroke-width="0.45"/></g>`
         );
       }
     }
@@ -720,22 +717,22 @@ function generateContributionCitySvg({ username, calendar }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="Contribution City 3D Skyline - ${totalContributions} contributions">
   <defs>
     <linearGradient id="cityBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b463d"/>
-      <stop offset="50%" stop-color="#0a2e30"/>
-      <stop offset="100%" stop-color="#0c2633"/>
+      <stop offset="0%" stop-color="#2b1055"/>
+      <stop offset="50%" stop-color="#190e36"/>
+      <stop offset="100%" stop-color="#120d29"/>
     </linearGradient>
     <linearGradient id="cityBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.5"/>
     </linearGradient>
-    <radialGradient id="cityGlow" cx="76%" cy="82%" r="36%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    <radialGradient id="cityGlow" cx="76%" cy="82%" r="38%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
     <style>
       @keyframes towerPulse {
         0%, 100% { opacity: 0.92; }
-        50% { opacity: 1; filter: brightness(1.12); }
+        50% { opacity: 1; filter: brightness(1.14); }
       }
       .bldg { animation: towerPulse 3.6s ease-in-out infinite; }
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
@@ -747,22 +744,21 @@ function generateContributionCitySvg({ username, calendar }) {
   <rect x="2" y="2" width="896" height="436" rx="18" fill="url(#cityGlow)"/>
 
   <!-- Top-Left Live Stats -->
-  <text x="42" y="64" fill="#5eead4" fill-opacity="0.85" font-size="12" font-weight="600" letter-spacing="2.2" class="mono">CONTRIBUTION CITY</text>
+  <text x="42" y="64" fill="#c084fc" fill-opacity="0.9" font-size="12" font-weight="600" letter-spacing="2.2" class="mono">CONTRIBUTION CITY</text>
   <text x="40" y="108" fill="#ffffff" font-size="40" font-weight="800" class="sans">${totalContributions}</text>
-  <text x="42" y="130" fill="#99f6e4" fill-opacity="0.8" font-size="14" class="sans">contributions in the last year</text>
-  <text x="42" y="162" fill="#5eead4" fill-opacity="0.88" font-size="13" class="sans">${activeDays} active days</text>
-  <text x="42" y="182" fill="#5eead4" fill-opacity="0.88" font-size="13" class="sans">Busiest day: ${busiestDay.count}${busiestDay.date ? ` (${busiestDay.date})` : ""}</text>
-  <text x="42" y="202" fill="#99f6e4" fill-opacity="0.72" font-size="12.5" class="sans">Best streak: ${longestStreak}d · Current: ${currentStreak}d</text>
+  <text x="42" y="130" fill="#e9d5ff" fill-opacity="0.82" font-size="14" class="sans">contributions in the last year</text>
+  <text x="42" y="162" fill="#c084fc" fill-opacity="0.9" font-size="13" class="sans">${activeDays} active days</text>
+  <text x="42" y="182" fill="#c084fc" fill-opacity="0.9" font-size="13" class="sans">Busiest day: ${busiestDay.count}${busiestDay.date ? ` (${busiestDay.date})` : ""}</text>
+  <text x="42" y="202" fill="#e9d5ff" fill-opacity="0.72" font-size="12.5" class="sans">Best streak: ${longestStreak}d · Current: ${currentStreak}d</text>
 
   <!-- Isometric 3D City -->
   <g transform="translate(22, 16)">
 ${shapes.join("\n")}
   </g>
 
-  <!-- Bottom-Left & Bottom-Right Footer -->
-  <text x="42" y="394" fill="#5eead4" fill-opacity="0.85" font-size="12.5" font-weight="600" class="mono">@${escapeXml(username)}</text>
-  <text x="42" y="414" fill="#94a3b8" fill-opacity="0.72" font-size="11.5" class="sans">3D view: live GitHub contribution skyline</text>
-  <text x="868" y="424" fill="#94a3b8" fill-opacity="0.5" font-size="11" text-anchor="end" class="sans">gitskins.com</text>
+  <!-- Bottom-Left Footer -->
+  <text x="42" y="394" fill="#c084fc" fill-opacity="0.88" font-size="12.5" font-weight="600" class="mono">@${escapeXml(username)}</text>
+  <text x="42" y="414" fill="#a78bfa" fill-opacity="0.7" font-size="11.5" class="sans">3D view: live GitHub contribution skyline</text>
 </svg>
 `;
 }
@@ -787,17 +783,17 @@ function generateProfileSignalSvg({ profile, calendar }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 356" width="900" height="356" role="img" aria-label="Profile Signal Live GitHub Stats">
   <defs>
     <linearGradient id="sigOuter" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b463d"/>
-      <stop offset="50%" stop-color="#0a2e30"/>
-      <stop offset="100%" stop-color="#0f2b3c"/>
+      <stop offset="0%" stop-color="#2b1055"/>
+      <stop offset="50%" stop-color="#1b0f3a"/>
+      <stop offset="100%" stop-color="#14102e"/>
     </linearGradient>
     <linearGradient id="sigInner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#062221" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#130926" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0d0b1e" stop-opacity="0.94"/>
     </linearGradient>
     <linearGradient id="sigBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
     </linearGradient>
     <style>
       @keyframes barPulse {
@@ -811,75 +807,73 @@ function generateProfileSignalSvg({ profile, calendar }) {
   </defs>
 
   <rect x="2" y="2" width="896" height="352" rx="18" fill="url(#sigOuter)" stroke="url(#sigBorder)" stroke-width="1.5"/>
-  <rect x="24" y="22" width="852" height="310" rx="14" fill="url(#sigInner)" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="24" y="22" width="852" height="312" rx="14" fill="url(#sigInner)" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1"/>
 
   <!-- Header -->
   <text x="48" y="60" fill="#ffffff" font-size="28" font-weight="800" class="sans">Profile Signal</text>
-  <text x="48" y="82" fill="#2dd4bf" font-size="14" font-weight="600" class="sans">Live GitHub stats styled by GitSkins · Auto-synced telemetry</text>
+  <text x="48" y="82" fill="#c084fc" font-size="14" font-weight="600" class="sans">Live GitHub stats · Auto-synced telemetry</text>
 
-  <!-- Primary Row (matches video layout: Stars, Contributions, Repos, Followers) -->
+  <!-- Primary Row: Stars, Contributions, Repos, Followers -->
   <!-- Card 1: Stars -->
   <g transform="translate(46, 98)">
-    <rect x="0" y="0" width="188" height="122" rx="14" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
-    <text x="18" y="34" fill="#99f6e4" font-size="13.5" font-weight="700" class="sans">Stars</text>
-    <text x="18" y="78" fill="#2dd4bf" font-size="38" font-weight="800" class="sans">${totalStars}</text>
-    <rect x="18" y="98" width="152" height="6" rx="3" fill="#1e293b"/>
-    <rect x="18" y="98" width="${barWidth(totalStars, 25)}" height="6" rx="3" fill="#2dd4bf" class="bar-anim"/>
+    <rect x="0" y="0" width="188" height="122" rx="14" fill="#0c0618" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="18" y="34" fill="#e9d5ff" font-size="13.5" font-weight="700" class="sans">Stars</text>
+    <text x="18" y="78" fill="#e879f9" font-size="38" font-weight="800" class="sans">${totalStars}</text>
+    <rect x="18" y="98" width="152" height="6" rx="3" fill="#23163d"/>
+    <rect x="18" y="98" width="${barWidth(totalStars, 25)}" height="6" rx="3" fill="#e879f9" class="bar-anim"/>
   </g>
 
   <!-- Card 2: Contributions -->
   <g transform="translate(252, 98)">
-    <rect x="0" y="0" width="188" height="122" rx="14" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
-    <text x="18" y="34" fill="#99f6e4" font-size="13.5" font-weight="700" class="sans">Contributions</text>
-    <text x="18" y="78" fill="#a78bfa" font-size="38" font-weight="800" class="sans">${totalContributions}</text>
-    <rect x="18" y="98" width="152" height="6" rx="3" fill="#1e293b"/>
-    <rect x="18" y="98" width="${barWidth(totalContributions, 150)}" height="6" rx="3" fill="#a78bfa" class="bar-anim"/>
+    <rect x="0" y="0" width="188" height="122" rx="14" fill="#0c0618" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="18" y="34" fill="#e9d5ff" font-size="13.5" font-weight="700" class="sans">Contributions</text>
+    <text x="18" y="78" fill="#c084fc" font-size="38" font-weight="800" class="sans">${totalContributions}</text>
+    <rect x="18" y="98" width="152" height="6" rx="3" fill="#23163d"/>
+    <rect x="18" y="98" width="${barWidth(totalContributions, 150)}" height="6" rx="3" fill="#c084fc" class="bar-anim"/>
   </g>
 
   <!-- Card 3: Repos Done -->
   <g transform="translate(458, 98)">
-    <rect x="0" y="0" width="188" height="122" rx="14" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
-    <text x="18" y="34" fill="#99f6e4" font-size="13.5" font-weight="700" class="sans">Repos</text>
-    <text x="18" y="78" fill="#60a5fa" font-size="38" font-weight="800" class="sans">${totalReposWorkedOn}</text>
-    <rect x="18" y="98" width="152" height="6" rx="3" fill="#1e293b"/>
-    <rect x="18" y="98" width="${barWidth(totalReposWorkedOn, 12)}" height="6" rx="3" fill="#60a5fa" class="bar-anim"/>
+    <rect x="0" y="0" width="188" height="122" rx="14" fill="#0c0618" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="18" y="34" fill="#e9d5ff" font-size="13.5" font-weight="700" class="sans">Repos</text>
+    <text x="18" y="78" fill="#a78bfa" font-size="38" font-weight="800" class="sans">${totalReposWorkedOn}</text>
+    <rect x="18" y="98" width="152" height="6" rx="3" fill="#23163d"/>
+    <rect x="18" y="98" width="${barWidth(totalReposWorkedOn, 12)}" height="6" rx="3" fill="#a78bfa" class="bar-anim"/>
   </g>
 
   <!-- Card 4: Followers -->
   <g transform="translate(664, 98)">
-    <rect x="0" y="0" width="188" height="122" rx="14" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
-    <text x="18" y="34" fill="#99f6e4" font-size="13.5" font-weight="700" class="sans">Followers</text>
-    <text x="18" y="78" fill="#38bdf8" font-size="38" font-weight="800" class="sans">${followers}</text>
-    <rect x="18" y="98" width="152" height="6" rx="3" fill="#1e293b"/>
-    <rect x="18" y="98" width="${barWidth(followers, 20)}" height="6" rx="3" fill="#38bdf8" class="bar-anim"/>
+    <rect x="0" y="0" width="188" height="122" rx="14" fill="#0c0618" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="18" y="34" fill="#e9d5ff" font-size="13.5" font-weight="700" class="sans">Followers</text>
+    <text x="18" y="78" fill="#818cf8" font-size="38" font-weight="800" class="sans">${followers}</text>
+    <rect x="18" y="98" width="152" height="6" rx="3" fill="#23163d"/>
+    <rect x="18" y="98" width="${barWidth(followers, 20)}" height="6" rx="3" fill="#818cf8" class="bar-anim"/>
   </g>
 
   <!-- Secondary Telemetry Row: Commits Done · New Projects Started · Pull Requests & Active Days -->
   <!-- Sub-Card 1: Commits Done -->
   <g transform="translate(46, 234)">
-    <rect x="0" y="0" width="258" height="80" rx="12" fill="#041819" fill-opacity="0.88" stroke="#34d399" stroke-opacity="0.32" stroke-width="1"/>
-    <text x="18" y="27" fill="#99f6e4" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">COMMITS AUTHORED</text>
-    <text x="18" y="59" fill="#34d399" font-size="28" font-weight="800" class="sans">${totalCommits}</text>
-    <text x="240" y="56" fill="#94a3b8" font-size="11.5" text-anchor="end" class="mono">across ${totalReposWorkedOn} repos</text>
+    <rect x="0" y="0" width="258" height="80" rx="12" fill="#0c0618" fill-opacity="0.9" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="18" y="27" fill="#e9d5ff" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">COMMITS AUTHORED</text>
+    <text x="18" y="59" fill="#c084fc" font-size="28" font-weight="800" class="sans">${totalCommits}</text>
+    <text x="240" y="56" fill="#a78bfa" fill-opacity="0.78" font-size="11.5" text-anchor="end" class="mono">across ${totalReposWorkedOn} repos</text>
   </g>
 
   <!-- Sub-Card 2: New Projects Started -->
   <g transform="translate(321, 234)">
-    <rect x="0" y="0" width="258" height="80" rx="12" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
-    <text x="18" y="27" fill="#99f6e4" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">NEW PROJECTS (${currentYear})</text>
-    <text x="18" y="59" fill="#5eead4" font-size="28" font-weight="800" class="sans">${newProjectsThisYear}</text>
-    <text x="240" y="56" fill="#94a3b8" font-size="11.5" text-anchor="end" class="mono">${publicRepos} owned · ${Math.max(0, totalReposWorkedOn - publicRepos)} collab</text>
+    <rect x="0" y="0" width="258" height="80" rx="12" fill="#0c0618" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="18" y="27" fill="#e9d5ff" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">NEW PROJECTS (${currentYear})</text>
+    <text x="18" y="59" fill="#e879f9" font-size="28" font-weight="800" class="sans">${newProjectsThisYear}</text>
+    <text x="240" y="56" fill="#a78bfa" fill-opacity="0.78" font-size="11.5" text-anchor="end" class="mono">${publicRepos} owned · ${Math.max(0, totalReposWorkedOn - publicRepos)} collab</text>
   </g>
 
   <!-- Sub-Card 3: PRs & Active Days -->
   <g transform="translate(596, 234)">
-    <rect x="0" y="0" width="256" height="80" rx="12" fill="#041819" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
-    <text x="18" y="27" fill="#99f6e4" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">PULL REQUESTS &amp; DAYS</text>
-    <text x="18" y="59" fill="#38bdf8" font-size="28" font-weight="800" class="sans">${prCount} <tspan fill="#64748b" font-size="18">/</tspan> <tspan fill="#a78bfa">${activeDays}d</tspan></text>
-    <text x="238" y="56" fill="#94a3b8" font-size="11.5" text-anchor="end" class="mono">PRs · active days</text>
+    <rect x="0" y="0" width="256" height="80" rx="12" fill="#0c0618" fill-opacity="0.9" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="18" y="27" fill="#e9d5ff" font-size="12" font-weight="700" letter-spacing="0.8" class="mono">PULL REQUESTS &amp; DAYS</text>
+    <text x="18" y="59" fill="#a78bfa" font-size="28" font-weight="800" class="sans">${prCount} <tspan fill="#6b5b95" font-size="18">/</tspan> <tspan fill="#d8b4fe">${activeDays}d</tspan></text>
+    <text x="238" y="56" fill="#a78bfa" fill-opacity="0.78" font-size="11.5" text-anchor="end" class="mono">PRs · active days</text>
   </g>
-
-  <text x="868" y="346" fill="#94a3b8" fill-opacity="0.5" font-size="11" text-anchor="end" class="sans">gitskins.com</text>
 </svg>
 `;
 }
@@ -892,7 +886,7 @@ function generateLandmarksSvg({ activeProjects, totalCommits }) {
   const topOffset = 80;
   const svgHeight = topOffset + rows * cardHeight + (rows - 1) * rowGap + 28;
 
-  const circumference = 2 * Math.PI * 24; // ~150.8
+  const circumference = 2 * Math.PI * 24;
 
   const cardsSvg = shown
     .map((proj, idx) => {
@@ -915,33 +909,33 @@ function generateLandmarksSvg({ activeProjects, totalCommits }) {
           : 100;
       const dash = ((commitShare / 100) * circumference).toFixed(1);
 
-      const dotColor = idx === 0 ? "#34d399" : idx === 1 ? "#38bdf8" : "#a78bfa";
+      const dotColor = idx === 0 ? "#c084fc" : idx === 1 ? "#e879f9" : "#818cf8";
       const headerLabel = proj.isOwned ? proj.name : proj.fullName;
 
       return `  <!-- Project Card ${idx + 1}: ${escapeXml(proj.fullName)} -->
   <g transform="translate(${x}, ${y})">
-    <rect x="0" y="0" width="412" height="${cardHeight}" rx="12" fill="#061d21" fill-opacity="0.92" stroke="#2dd4bf" stroke-opacity="0.34" stroke-width="1"/>
-    <text x="16" y="24" fill="#5eead4" font-size="12" class="mono">• ${escapeXml(truncate(headerLabel, 38))}</text>
+    <rect x="0" y="0" width="412" height="${cardHeight}" rx="12" fill="#110824" fill-opacity="0.93" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="16" y="24" fill="#c084fc" font-size="12" class="mono">• ${escapeXml(truncate(headerLabel, 38))}</text>
     <circle cx="394" cy="20" r="4" fill="${dotColor}" class="dot"/>
-    <line x1="1" y1="36" x2="411" y2="36" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="1" y1="36" x2="411" y2="36" stroke="#a855f7" stroke-opacity="0.24" stroke-width="1"/>
 
-    <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">${escapeXml(truncate(proj.name, 24))} <tspan fill="#2dd4bf" class="cursor">_</tspan></text>
-    <text x="18" y="90" fill="#99f6e4" fill-opacity="0.8" font-size="12" class="mono">${escapeXml(line1)}</text>
-    ${line2 ? `<text x="18" y="107" fill="#99f6e4" fill-opacity="0.75" font-size="12" class="mono">${escapeXml(line2)}</text>` : ""}
+    <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">${escapeXml(truncate(proj.name, 24))} <tspan fill="#c084fc" class="cursor">_</tspan></text>
+    <text x="18" y="90" fill="#e9d5ff" fill-opacity="0.82" font-size="12" class="mono">${escapeXml(line1)}</text>
+    ${line2 ? `<text x="18" y="107" fill="#e9d5ff" fill-opacity="0.76" font-size="12" class="mono">${escapeXml(line2)}</text>` : ""}
 
     <!-- Tag pills -->
-    <rect x="18" y="120" width="${tagWidth.toFixed(0)}" height="22" rx="11" fill="#0d3534" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1"/>
-    <text x="${(18 + tagWidth / 2).toFixed(1)}" y="135" fill="#5eead4" font-size="11" text-anchor="middle" class="mono">${escapeXml(tagLabel)}</text>
+    <rect x="18" y="120" width="${tagWidth.toFixed(0)}" height="22" rx="11" fill="#27134a" stroke="#c084fc" stroke-opacity="0.44" stroke-width="1"/>
+    <text x="${(18 + tagWidth / 2).toFixed(1)}" y="135" fill="#e9d5ff" font-size="11" text-anchor="middle" class="mono">${escapeXml(tagLabel)}</text>
 
-    <rect x="${(26 + tagWidth).toFixed(0)}" y="120" width="96" height="22" rx="11" fill="#0a2536" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
-    <text x="${(26 + tagWidth + 48).toFixed(1)}" y="135" fill="#93c5fd" font-size="11" text-anchor="middle" class="mono">${proj.userCommitsSampled || 1} commits</text>
+    <rect x="${(26 + tagWidth).toFixed(0)}" y="120" width="96" height="22" rx="11" fill="#1d123d" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="${(26 + tagWidth + 48).toFixed(1)}" y="135" fill="#c4b5fd" font-size="11" text-anchor="middle" class="mono">${proj.userCommitsSampled || 1} commits</text>
 
     <!-- Footer -->
-    <text x="18" y="161" fill="#60a5fa" font-size="12" class="mono">★ <tspan fill="#e2e8f0" font-weight="700">${proj.stars || 0}</tspan>  <tspan fill="#94a3b8" font-size="11.5">updated ${escapeXml(formatRelativeTime(proj.updatedAt))}</tspan></text>
+    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">${proj.stars || 0}</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated ${escapeXml(formatRelativeTime(proj.updatedAt))}</tspan></text>
 
     <!-- Activity Share Ring -->
     <g transform="translate(364, 102)">
-      <circle cx="0" cy="0" r="24" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#23163d" stroke-width="6.5"/>
       <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
               stroke-dasharray="${dash} ${circumference.toFixed(1)}" transform="rotate(-90)"/>
       <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">${commitShare}%</text>
@@ -953,18 +947,18 @@ function generateLandmarksSvg({ activeProjects, totalCommits }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 ${svgHeight}" width="900" height="${svgHeight}" role="img" aria-label="Projects List - ${activeProjects.length} active projects">
   <defs>
     <linearGradient id="landBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b463d"/>
-      <stop offset="50%" stop-color="#0a2e30"/>
-      <stop offset="100%" stop-color="#0f2b3c"/>
+      <stop offset="0%" stop-color="#2b1055"/>
+      <stop offset="50%" stop-color="#1b0f3a"/>
+      <stop offset="100%" stop-color="#14102e"/>
     </linearGradient>
     <linearGradient id="landBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#38bdf8" stroke-opacity="0.5"/>
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
     </linearGradient>
     <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399"/>
-      <stop offset="55%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="55%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
     <style>
       @keyframes blink {
@@ -985,14 +979,12 @@ function generateLandmarksSvg({ activeProjects, totalCommits }) {
   <rect x="2" y="2" width="896" height="${svgHeight - 4}" rx="18" fill="url(#landBg)" stroke="url(#landBorder)" stroke-width="1.5"/>
 
   <!-- Top Terminal Bar -->
-  <text x="32" y="42" fill="#5eead4" font-size="13.5" font-weight="700" letter-spacing="1.6" class="mono">PROJECTS.LIST</text>
-  <text x="190" y="42" fill="#99f6e4" fill-opacity="0.65" font-size="12.5" class="mono">./projects.sh --active --live</text>
-  <text x="866" y="42" fill="#5eead4" fill-opacity="0.82" font-size="12.5" text-anchor="end" class="mono">${activeProjects.length} active project${activeProjects.length === 1 ? "" : "s"}</text>
-  <line x1="30" y1="56" x2="870" y2="56" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="32" y="42" fill="#c084fc" font-size="13.5" font-weight="700" letter-spacing="1.6" class="mono">PROJECTS.LIST</text>
+  <text x="190" y="42" fill="#e9d5ff" fill-opacity="0.68" font-size="12.5" class="mono">./projects.sh --active --live</text>
+  <text x="866" y="42" fill="#c084fc" fill-opacity="0.88" font-size="12.5" text-anchor="end" class="mono">${activeProjects.length} active project${activeProjects.length === 1 ? "" : "s"}</text>
+  <line x1="30" y1="56" x2="870" y2="56" stroke="#a855f7" stroke-opacity="0.3" stroke-width="1"/>
 
 ${cardsSvg}
-
-  <text x="868" y="${svgHeight - 8}" fill="#94a3b8" fill-opacity="0.5" font-size="11" text-anchor="end" class="sans">gitskins.com</text>
 </svg>
 `;
 }
@@ -1010,19 +1002,19 @@ function generateSingleProjectCardSvg(proj, idx, totalCommits) {
       ? Math.min(99, Math.max(12, Math.round((proj.userCommitsSampled / totalCommits) * 100)))
       : 100;
   const dash = ((commitShare / 100) * circumference).toFixed(1);
-  const dotColor = idx === 0 ? "#34d399" : idx === 1 ? "#38bdf8" : "#a78bfa";
+  const dotColor = idx === 0 ? "#c084fc" : idx === 1 ? "#e879f9" : "#818cf8";
   const headerLabel = proj.isOwned ? proj.name : proj.fullName;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 186" width="432" height="186" role="img" aria-label="${escapeXml(proj.fullName)}">
   <defs>
     <linearGradient id="cardOuter" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#082829"/>
-      <stop offset="100%" stop-color="#071b24"/>
+      <stop offset="0%" stop-color="#210d42"/>
+      <stop offset="100%" stop-color="#120926"/>
     </linearGradient>
     <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399"/>
-      <stop offset="55%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#a78bfa"/>
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="55%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
     <style>
       @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
@@ -1032,20 +1024,20 @@ function generateSingleProjectCardSvg(proj, idx, totalCommits) {
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
     </style>
   </defs>
-  <rect x="2" y="2" width="428" height="182" rx="14" fill="url(#cardOuter)" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="1.3"/>
-  <text x="18" y="27" fill="#5eead4" font-size="12" class="mono">• ${escapeXml(truncate(headerLabel, 38))}</text>
+  <rect x="2" y="2" width="428" height="182" rx="14" fill="url(#cardOuter)" stroke="#a855f7" stroke-opacity="0.46" stroke-width="1.3"/>
+  <text x="18" y="27" fill="#c084fc" font-size="12" class="mono">• ${escapeXml(truncate(headerLabel, 38))}</text>
   <circle cx="408" cy="23" r="4.2" fill="${dotColor}" class="dot"/>
-  <line x1="3" y1="39" x2="429" y2="39" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1"/>
-  <text x="20" y="69" fill="#ffffff" font-size="18" font-weight="700" class="mono">${escapeXml(truncate(proj.name, 24))} <tspan fill="#2dd4bf" class="cursor">_</tspan></text>
-  <text x="20" y="93" fill="#99f6e4" fill-opacity="0.82" font-size="12" class="mono">${escapeXml(line1)}</text>
-  ${line2 ? `<text x="20" y="110" fill="#99f6e4" fill-opacity="0.76" font-size="12" class="mono">${escapeXml(line2)}</text>` : ""}
-  <rect x="20" y="124" width="${tagWidth.toFixed(0)}" height="22" rx="11" fill="#0d3534" stroke="#2dd4bf" stroke-opacity="0.42" stroke-width="1"/>
-  <text x="${(20 + tagWidth / 2).toFixed(1)}" y="139" fill="#5eead4" font-size="11" text-anchor="middle" class="mono">${escapeXml(tagLabel)}</text>
-  <rect x="${(28 + tagWidth).toFixed(0)}" y="124" width="96" height="22" rx="11" fill="#0a2536" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
-  <text x="${(28 + tagWidth + 48).toFixed(1)}" y="139" fill="#93c5fd" font-size="11" text-anchor="middle" class="mono">${proj.userCommitsSampled || 1} commits</text>
-  <text x="20" y="167" fill="#60a5fa" font-size="12" class="mono">★ <tspan fill="#e2e8f0" font-weight="700">${proj.stars || 0}</tspan>  <tspan fill="#94a3b8" font-size="11.5">updated ${escapeXml(formatRelativeTime(proj.updatedAt))} · click to open ↗</tspan></text>
+  <line x1="3" y1="39" x2="429" y2="39" stroke="#a855f7" stroke-opacity="0.24" stroke-width="1"/>
+  <text x="20" y="69" fill="#ffffff" font-size="18" font-weight="700" class="mono">${escapeXml(truncate(proj.name, 24))} <tspan fill="#c084fc" class="cursor">_</tspan></text>
+  <text x="20" y="93" fill="#e9d5ff" fill-opacity="0.84" font-size="12" class="mono">${escapeXml(line1)}</text>
+  ${line2 ? `<text x="20" y="110" fill="#e9d5ff" fill-opacity="0.78" font-size="12" class="mono">${escapeXml(line2)}</text>` : ""}
+  <rect x="20" y="124" width="${tagWidth.toFixed(0)}" height="22" rx="11" fill="#27134a" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="${(20 + tagWidth / 2).toFixed(1)}" y="139" fill="#e9d5ff" font-size="11" text-anchor="middle" class="mono">${escapeXml(tagLabel)}</text>
+  <rect x="${(28 + tagWidth).toFixed(0)}" y="124" width="96" height="22" rx="11" fill="#1d123d" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="${(28 + tagWidth + 48).toFixed(1)}" y="139" fill="#c4b5fd" font-size="11" text-anchor="middle" class="mono">${proj.userCommitsSampled || 1} commits</text>
+  <text x="20" y="167" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">${proj.stars || 0}</tspan>  <tspan fill="#a78bfa" fill-opacity="0.8" font-size="11.5">updated ${escapeXml(formatRelativeTime(proj.updatedAt))} · click to open ↗</tspan></text>
   <g transform="translate(380, 106)">
-    <circle cx="0" cy="0" r="22" fill="none" stroke="#1e293b" stroke-width="6"/>
+    <circle cx="0" cy="0" r="22" fill="none" stroke="#23163d" stroke-width="6"/>
     <circle cx="0" cy="0" r="22" fill="none" stroke="url(#ringGrad)" stroke-width="6" stroke-linecap="round"
             stroke-dasharray="${dash} ${circumference.toFixed(1)}" transform="rotate(-90)"/>
     <text x="0" y="4" fill="#ffffff" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">${commitShare}%</text>
@@ -1058,17 +1050,17 @@ function generateVisitGithubSvg({ username }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 132" width="442" height="132" role="img" aria-label="Visit GitHub @${escapeXml(username)}">
   <defs>
     <linearGradient id="visOuterGh" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b463d"/>
-      <stop offset="50%" stop-color="#0a2e30"/>
-      <stop offset="100%" stop-color="#0f2b3c"/>
+      <stop offset="0%" stop-color="#2b1055"/>
+      <stop offset="50%" stop-color="#1b0f3a"/>
+      <stop offset="100%" stop-color="#14102e"/>
     </linearGradient>
     <linearGradient id="visInnerGh" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#062221" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#130926" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0d0b1e" stop-opacity="0.94"/>
     </linearGradient>
     <linearGradient id="visBorderGh" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
     </linearGradient>
     <filter id="btnGlowGh" x="-20%" y="-40%" width="140%" height="180%">
       <feGaussianBlur stdDeviation="4" result="blur"/>
@@ -1088,18 +1080,16 @@ function generateVisitGithubSvg({ username }) {
   </defs>
 
   <rect x="2" y="2" width="438" height="128" rx="18" fill="url(#visOuterGh)" stroke="url(#visBorderGh)" stroke-width="1.5"/>
-  <rect x="20" y="22" width="402" height="88" rx="14" fill="url(#visInnerGh)" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="20" y="22" width="402" height="88" rx="14" fill="url(#visInnerGh)" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1"/>
 
   <!-- Centered Glowing GitHub Pill Button -->
   <g transform="translate(103, 38)">
-    <rect x="0" y="0" width="236" height="56" rx="28" fill="#06191e" stroke="#5eead4" stroke-width="1.6" filter="url(#btnGlowGh)" class="glow-pill"/>
-    <circle cx="28" cy="28" r="15" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <rect x="0" y="0" width="236" height="56" rx="28" fill="#140929" stroke="#c084fc" stroke-width="1.6" filter="url(#btnGlowGh)" class="glow-pill"/>
+    <circle cx="28" cy="28" r="15" fill="#27154a" stroke="#a855f7" stroke-opacity="0.7" stroke-width="1"/>
     <path transform="translate(18, 18) scale(1.25)" fill="#ffffff" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
-    <text x="53" y="24" fill="#5eead4" font-size="11.5" font-weight="700" class="sans">GitHub</text>
+    <text x="53" y="24" fill="#c084fc" font-size="11.5" font-weight="700" class="sans">GitHub</text>
     <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">@${escapeXml(username)}</text>
   </g>
-
-  <text x="416" y="122" fill="#94a3b8" fill-opacity="0.5" font-size="10.5" text-anchor="end" class="sans">gitskins.com</text>
 </svg>
 `;
 }
@@ -1108,17 +1098,17 @@ function generateVisitLinkedinSvg({ linkedinName }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 132" width="442" height="132" role="img" aria-label="Visit LinkedIn ${escapeXml(linkedinName)}">
   <defs>
     <linearGradient id="visOuterLi" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b463d"/>
-      <stop offset="50%" stop-color="#0a2e30"/>
-      <stop offset="100%" stop-color="#0f2b3c"/>
+      <stop offset="0%" stop-color="#2b1055"/>
+      <stop offset="50%" stop-color="#1b0f3a"/>
+      <stop offset="100%" stop-color="#14102e"/>
     </linearGradient>
     <linearGradient id="visInnerLi" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#062221" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#130926" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0d0b1e" stop-opacity="0.94"/>
     </linearGradient>
     <linearGradient id="visBorderLi" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.62"/>
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0.52"/>
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.56"/>
     </linearGradient>
     <filter id="btnGlowLi" x="-20%" y="-40%" width="140%" height="180%">
       <feGaussianBlur stdDeviation="4" result="blur"/>
@@ -1138,18 +1128,16 @@ function generateVisitLinkedinSvg({ linkedinName }) {
   </defs>
 
   <rect x="2" y="2" width="438" height="128" rx="18" fill="url(#visOuterLi)" stroke="url(#visBorderLi)" stroke-width="1.5"/>
-  <rect x="20" y="22" width="402" height="88" rx="14" fill="url(#visInnerLi)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+  <rect x="20" y="22" width="402" height="88" rx="14" fill="url(#visInnerLi)" stroke="#c084fc" stroke-opacity="0.32" stroke-width="1"/>
 
   <!-- Centered Glowing LinkedIn Pill Button -->
   <g transform="translate(85, 38)">
-    <rect x="0" y="0" width="272" height="56" rx="28" fill="#06191e" stroke="#38bdf8" stroke-width="1.6" filter="url(#btnGlowLi)" class="glow-pill"/>
-    <circle cx="28" cy="28" r="15" fill="#0a66c2" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
+    <rect x="0" y="0" width="272" height="56" rx="28" fill="#140929" stroke="#e879f9" stroke-width="1.6" filter="url(#btnGlowLi)" class="glow-pill"/>
+    <circle cx="28" cy="28" r="15" fill="#6d28d9" stroke="#e879f9" stroke-opacity="0.7" stroke-width="1"/>
     <path transform="translate(19.5, 19.5) scale(1.06)" fill="#ffffff" d="M13.63 13.63h-2.37V9.92c0-.88-.02-2.02-1.23-2.02-1.23 0-1.42.96-1.42 1.96v3.77H6.24V6h2.27v1.04h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.85 1.58 2.85 3.63v4.19zM3.56 4.96a1.38 1.38 0 110-2.76 1.38 1.38 0 010 2.76zm1.19 8.67H2.37V6h2.38v7.63z"/>
-    <text x="53" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" class="sans">LinkedIn</text>
+    <text x="53" y="24" fill="#e879f9" font-size="11.5" font-weight="700" class="sans">LinkedIn</text>
     <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">${escapeXml(truncate(linkedinName, 24))}</text>
   </g>
-
-  <text x="416" y="122" fill="#94a3b8" fill-opacity="0.5" font-size="10.5" text-anchor="end" class="sans">gitskins.com</text>
 </svg>
 `;
 }
@@ -1158,17 +1146,17 @@ function generateVisitSvg({ username, linkedinName = LINKEDIN_HANDLE }) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="Visit GitHub @${escapeXml(username)} and LinkedIn ${escapeXml(linkedinName)}">
   <defs>
     <linearGradient id="visOuter" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b463d"/>
-      <stop offset="50%" stop-color="#0a2e30"/>
-      <stop offset="100%" stop-color="#0f2b3c"/>
+      <stop offset="0%" stop-color="#2b1055"/>
+      <stop offset="50%" stop-color="#1b0f3a"/>
+      <stop offset="100%" stop-color="#14102e"/>
     </linearGradient>
     <linearGradient id="visInner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#062221" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#130926" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0d0b1e" stop-opacity="0.94"/>
     </linearGradient>
     <linearGradient id="visBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.55"/>
     </linearGradient>
     <filter id="btnGlow" x="-20%" y="-40%" width="140%" height="180%">
       <feGaussianBlur stdDeviation="4" result="blur"/>
@@ -1188,25 +1176,23 @@ function generateVisitSvg({ username, linkedinName = LINKEDIN_HANDLE }) {
   </defs>
 
   <rect x="2" y="2" width="896" height="128" rx="18" fill="url(#visOuter)" stroke="url(#visBorder)" stroke-width="1.5"/>
-  <rect x="24" y="22" width="852" height="88" rx="14" fill="url(#visInner)" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="24" y="22" width="852" height="88" rx="14" fill="url(#visInner)" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1"/>
 
   <g transform="translate(178, 38)">
-    <rect x="0" y="0" width="236" height="56" rx="28" fill="#06191e" stroke="#5eead4" stroke-width="1.6" filter="url(#btnGlow)" class="glow-pill"/>
-    <circle cx="28" cy="28" r="15" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <rect x="0" y="0" width="236" height="56" rx="28" fill="#140929" stroke="#c084fc" stroke-width="1.6" filter="url(#btnGlow)" class="glow-pill"/>
+    <circle cx="28" cy="28" r="15" fill="#27154a" stroke="#a855f7" stroke-opacity="0.7" stroke-width="1"/>
     <path transform="translate(18, 18) scale(1.25)" fill="#ffffff" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
-    <text x="53" y="24" fill="#5eead4" font-size="11.5" font-weight="700" class="sans">GitHub</text>
+    <text x="53" y="24" fill="#c084fc" font-size="11.5" font-weight="700" class="sans">GitHub</text>
     <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">@${escapeXml(username)}</text>
   </g>
 
   <g transform="translate(446, 38)">
-    <rect x="0" y="0" width="276" height="56" rx="28" fill="#06191e" stroke="#38bdf8" stroke-width="1.6" filter="url(#btnGlow)" class="glow-pill"/>
-    <circle cx="28" cy="28" r="15" fill="#0a66c2" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
+    <rect x="0" y="0" width="276" height="56" rx="28" fill="#140929" stroke="#e879f9" stroke-width="1.6" filter="url(#btnGlow)" class="glow-pill"/>
+    <circle cx="28" cy="28" r="15" fill="#6d28d9" stroke="#e879f9" stroke-opacity="0.7" stroke-width="1"/>
     <path transform="translate(19.5, 19.5) scale(1.06)" fill="#ffffff" d="M13.63 13.63h-2.37V9.92c0-.88-.02-2.02-1.23-2.02-1.23 0-1.42.96-1.42 1.96v3.77H6.24V6h2.27v1.04h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.85 1.58 2.85 3.63v4.19zM3.56 4.96a1.38 1.38 0 110-2.76 1.38 1.38 0 010 2.76zm1.19 8.67H2.37V6h2.38v7.63z"/>
-    <text x="53" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" class="sans">LinkedIn</text>
+    <text x="53" y="24" fill="#e879f9" font-size="11.5" font-weight="700" class="sans">LinkedIn</text>
     <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">${escapeXml(truncate(linkedinName, 24))}</text>
   </g>
-
-  <text x="868" y="122" fill="#94a3b8" fill-opacity="0.5" font-size="11" text-anchor="end" class="sans">gitskins.com</text>
 </svg>
 `;
 }
@@ -1247,21 +1233,30 @@ ${tiles}
 `;
 }
 
-function generateNavPillSvg({ label, value, accent = "#2dd4bf", width = 214 }) {
+function generateNavPillSvg({
+  label,
+  value,
+  accent = "#c084fc",
+  border = accent,
+  bgStart = "#261147",
+  bgEnd = "#130a26",
+  labelColor = "#f8fafc",
+  width = 214,
+}) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 36" width="${width}" height="36" role="img" aria-label="${escapeXml(`${label}: ${value}`)}">
   <defs>
     <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0a3330"/>
-      <stop offset="100%" stop-color="#071d24"/>
+      <stop offset="0%" stop-color="${bgStart}"/>
+      <stop offset="100%" stop-color="${bgEnd}"/>
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
     </style>
   </defs>
-  <rect x="1.5" y="1.5" width="${width - 3}" height="33" rx="16.5" fill="url(#pBg)" stroke="${accent}" stroke-opacity="0.52" stroke-width="1.2"/>
-  <circle cx="16" cy="18" r="3.5" fill="${accent}"/>
-  <text x="26" y="22" fill="#e2e8f0" font-size="11.5" font-weight="700" class="sans">${escapeXml(label)}</text>
+  <rect x="1.5" y="1.5" width="${width - 3}" height="33" rx="16.5" fill="url(#pBg)" stroke="${border}" stroke-opacity="0.72" stroke-width="1.3"/>
+  <circle cx="16" cy="18" r="3.8" fill="${accent}"/>
+  <text x="26" y="22" fill="${labelColor}" font-size="11.5" font-weight="700" class="sans">${escapeXml(label)}</text>
   <text x="${width - 14}" y="22" fill="${accent}" font-size="11.5" font-weight="700" text-anchor="end" class="mono">${escapeXml(value)}</text>
 </svg>
 `;
@@ -1324,8 +1319,8 @@ function generateMarkdown({ profile, calendar }) {
     .map((r) => {
       const status =
         Date.now() - new Date(r.updatedAt || 0).getTime() < 30 * 86400000
-          ? "🟢 Active"
-          : "🔵 Maintained";
+          ? "🟣 Active"
+          : "🔹 Maintained";
       const summary = (r.description || r.latestCommitMsg || "GitHub repository").replace(/\|/g, "\\|");
       return `| [**${r.fullName}**](${r.htmlUrl}) | ${status} | \`${r.language || "Code"}\` | **${r.userCommitsSampled || "—"}** | ★ ${r.stars || 0} | ${formatRelativeTime(r.updatedAt)} | ${truncate(summary, 58)} |`;
     })
@@ -1479,7 +1474,7 @@ ${allRepoRows}
 </p>
 
 <p align="center">
-  <sub>${escapeXml(displayName)} · Contribution city inspired by <a href="https://www.gitskins.com">GitSkins</a> · Auto-synced via GitHub Actions</sub>
+  <sub>${escapeXml(displayName)} · Auto-synced via GitHub Actions</sub>
 </p>
 `;
 }
@@ -1532,22 +1527,58 @@ async function main() {
     fs.writeFile(path.join(ASSETS_DIR, "visit-linkedin.svg"), visitLinkedinSvg, "utf8"),
     fs.writeFile(
       path.join(ASSETS_DIR, "nav-city.svg"),
-      generateNavPillSvg({ label: "Skyline", value: `${calendar.totalContributions} contribs`, accent: "#2dd4bf", width: 206 }),
+      generateNavPillSvg({
+        label: "Skyline",
+        value: `${calendar.totalContributions} contribs`,
+        accent: "#ff3b3b",
+        border: "#e61b1b",
+        bgStart: "#2e090d",
+        bgEnd: "#170508",
+        labelColor: "#ffe4e6",
+        width: 206,
+      }),
       "utf8"
     ),
     fs.writeFile(
       path.join(ASSETS_DIR, "nav-stats.svg"),
-      generateNavPillSvg({ label: "Telemetry", value: `${profile.totalCommits} commits`, accent: "#38bdf8", width: 214 }),
+      generateNavPillSvg({
+        label: "Telemetry",
+        value: `${profile.totalCommits} commits`,
+        accent: "#3b82f6",
+        border: "#004de6",
+        bgStart: "#07183d",
+        bgEnd: "#040c21",
+        labelColor: "#dbeafe",
+        width: 214,
+      }),
       "utf8"
     ),
     fs.writeFile(
       path.join(ASSETS_DIR, "nav-projects.svg"),
-      generateNavPillSvg({ label: "Working On", value: `${profile.activeProjects.length} active`, accent: "#a78bfa", width: 208 }),
+      generateNavPillSvg({
+        label: "Working On",
+        value: `${profile.activeProjects.length} active`,
+        accent: "#ff80ff",
+        border: "#f472df",
+        bgStart: "#2e0c2e",
+        bgEnd: "#170618",
+        labelColor: "#fae8ff",
+        width: 208,
+      }),
       "utf8"
     ),
     fs.writeFile(
       path.join(ASSETS_DIR, "nav-new.svg"),
-      generateNavPillSvg({ label: `Started ${currentYear}`, value: `${profile.newProjectsThisYear} repos`, accent: "#34d399", width: 212 }),
+      generateNavPillSvg({
+        label: `Started ${currentYear}`,
+        value: `${profile.newProjectsThisYear} repos`,
+        accent: "#f6bd74",
+        border: "#e5a34f",
+        bgStart: "#2b1c0a",
+        bgEnd: "#170e05",
+        labelColor: "#fef3c7",
+        width: 212,
+      }),
       "utf8"
     ),
   ];

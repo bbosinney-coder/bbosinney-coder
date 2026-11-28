@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Bradley_Bosinney GitHub Profile Banner">
   <defs>
     <linearGradient id="bgOuter" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b463d"/>
-      <stop offset="48%" stop-color="#0a2e30"/>
-      <stop offset="100%" stop-color="#0f2b3c"/>
+      <stop offset="0%" stop-color="#2b1055"/>
+      <stop offset="48%" stop-color="#1b0f3a"/>
+      <stop offset="100%" stop-color="#14102e"/>
     </linearGradient>
     <linearGradient id="bgInner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#062221" stop-opacity="0.88"/>
-      <stop offset="55%" stop-color="#061b20" stop-opacity="0.92"/>
-      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+      <stop offset="0%" stop-color="#130926" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#100921" stop-opacity="0.93"/>
+      <stop offset="100%" stop-color="#0d0b1e" stop-opacity="0.93"/>
     </linearGradient>
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.68"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.58"/>
     </linearGradient>
     <radialGradient id="topGlow" cx="35%" cy="0%" r="65%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="bottomGlow" cx="65%" cy="100%" r="55%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#113837" stop-opacity="0.88"/>
-      <stop offset="100%" stop-color="#0a2429" stop-opacity="0.88"/>
+      <stop offset="0%" stop-color="#261247" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#160d2e" stop-opacity="0.9"/>
     </linearGradient>
     <filter id="glowDot" x="-100%" y="-100%" width="300%" height="300%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
@@ -79,20 +79,20 @@
   <rect x="2" y="2" width="896" height="236" rx="18" fill="url(#bottomGlow)" class="ambient-glow"/>
 
   <!-- Inner dark card -->
-  <rect x="26" y="26" width="848" height="184" rx="14" fill="url(#bgInner)" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+  <rect x="26" y="26" width="848" height="184" rx="14" fill="url(#bgInner)" stroke="#a855f7" stroke-opacity="0.32" stroke-width="1"/>
 
   <!-- Decorative signal arc -->
-  <path d="M 185 56 Q 310 38 430 80" fill="none" stroke="#5eead4" stroke-opacity="0.22" stroke-width="1.2"/>
+  <path d="M 185 56 Q 310 38 430 80" fill="none" stroke="#c084fc" stroke-opacity="0.24" stroke-width="1.2"/>
 
   <!-- Live status badge top-right -->
   <g transform="translate(684, 42)">
-    <rect x="0" y="0" width="170" height="26" rx="13" fill="#072726" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="1"/>
-    <circle cx="15" cy="13" r="4" fill="#34d399" filter="url(#glowDot)" class="dot-pulse"/>
-    <text x="27" y="17" fill="#99f6e4" font-size="11" font-weight="600" class="mono">ACTIVE: my-monorepo</text>
+    <rect x="0" y="0" width="170" height="26" rx="13" fill="#1d0d38" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="15" cy="13" r="4" fill="#c084fc" filter="url(#glowDot)" class="dot-pulse"/>
+    <text x="27" y="17" fill="#e9d5ff" font-size="11" font-weight="600" class="mono">ACTIVE: my-monorepo</text>
   </g>
 
   <!-- Avatar Ring -->
-  <circle cx="114" cy="96" r="49" fill="none" stroke="#5eead4" stroke-opacity="0.72" stroke-width="2.5" filter="url(#ringGlow)"/>
+  <circle cx="114" cy="96" r="49" fill="none" stroke="#c084fc" stroke-opacity="0.78" stroke-width="2.5" filter="url(#ringGlow)"/>
   <circle cx="114" cy="96" r="46" fill="#ffffff"/>
 
   <g clip-path="url(#avatarClip)">
@@ -100,31 +100,29 @@
   </g>
 
   <!-- Handle -->
-  <text x="184" y="68" fill="#5eead4" font-size="16" font-weight="600" letter-spacing="1.2" class="mono">@bbosinney-coder</text>
+  <text x="184" y="68" fill="#c084fc" font-size="16" font-weight="600" letter-spacing="1.2" class="mono">@bbosinney-coder</text>
 
   <!-- Display Name -->
-  <text x="182" y="121" fill="#ffffff" font-size="40" font-weight="800" letter-spacing="-0.5" class="sans">Bradley<tspan class="cursor-blink" fill="#5eead4">_</tspan>Bosinney</text>
+  <text x="182" y="121" fill="#ffffff" font-size="40" font-weight="800" letter-spacing="-0.5" class="sans">Bradley<tspan class="cursor-blink" fill="#c084fc">_</tspan>Bosinney</text>
 
   <!-- Tagline -->
-  <text x="184" y="149" fill="#99f6e4" fill-opacity="0.82" font-size="15.5" font-weight="400" class="sans">Building with code on GitHub.</text>
+  <text x="184" y="149" fill="#e9d5ff" fill-opacity="0.82" font-size="15.5" font-weight="400" class="sans">Building with code on GitHub.</text>
 
   <!-- Pills -->
   <g class="badge-float-1">
-    <rect x="46" y="164" width="118" height="30" rx="15" fill="url(#pillBg)" stroke="#2dd4bf" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="105" y="184" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle" class="sans">Open Source</text>
+    <rect x="46" y="164" width="118" height="30" rx="15" fill="url(#pillBg)" stroke="#a855f7" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="105" y="184" fill="#f3e8ff" font-size="13" font-weight="600" text-anchor="middle" class="sans">Open Source</text>
   </g>
   <g class="badge-float-2">
-    <rect x="176" y="164" width="118" height="30" rx="15" fill="url(#pillBg)" stroke="#2dd4bf" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="235" y="184" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle" class="sans">5 Projects</text>
+    <rect x="176" y="164" width="118" height="30" rx="15" fill="url(#pillBg)" stroke="#a855f7" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="235" y="184" fill="#f3e8ff" font-size="13" font-weight="600" text-anchor="middle" class="sans">5 Projects</text>
   </g>
   <g class="badge-float-3">
-    <rect x="306" y="164" width="104" height="30" rx="15" fill="url(#pillBg)" stroke="#2dd4bf" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="358" y="184" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle" class="sans">Systems</text>
+    <rect x="306" y="164" width="104" height="30" rx="15" fill="url(#pillBg)" stroke="#a855f7" stroke-opacity="0.42" stroke-width="1"/>
+    <text x="358" y="184" fill="#f3e8ff" font-size="13" font-weight="600" text-anchor="middle" class="sans">Systems</text>
   </g>
   <g class="badge-float-4">
-    <rect x="422" y="164" width="132" height="30" rx="15" fill="url(#pillBg)" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="488" y="184" fill="#99f6e4" font-size="12.5" font-weight="600" text-anchor="middle" class="mono">● Auto-Synced</text>
+    <rect x="422" y="164" width="132" height="30" rx="15" fill="url(#pillBg)" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="488" y="184" fill="#e9d5ff" font-size="12.5" font-weight="600" text-anchor="middle" class="mono">● Auto-Synced</text>
   </g>
-
-  <text x="868" y="225" fill="#94a3b8" fill-opacity="0.52" font-size="11" text-anchor="end" class="sans">gitskins.com</text>
 </svg>
