@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 132" width="442" height="132" role="img" aria-label="Visit LinkedIn Bradley Sean Bosinney">
+  <defs>
+    <linearGradient id="visOuterLi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b463d"/>
+      <stop offset="50%" stop-color="#0a2e30"/>
+      <stop offset="100%" stop-color="#0f2b3c"/>
+    </linearGradient>
+    <linearGradient id="visInnerLi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062221" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="visBorderLi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.52"/>
+    </linearGradient>
+    <filter id="btnGlowLi" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes pillGlow {
+        0%, 100% { stroke-opacity: 0.65; }
+        50% { stroke-opacity: 1; }
+      }
+      .glow-pill { animation: pillGlow 2.6s ease-in-out 0.6s infinite; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="438" height="128" rx="18" fill="url(#visOuterLi)" stroke="url(#visBorderLi)" stroke-width="1.5"/>
+  <rect x="20" y="22" width="402" height="88" rx="14" fill="url(#visInnerLi)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+
+  <!-- Centered Glowing LinkedIn Pill Button -->
+  <g transform="translate(85, 38)">
+    <rect x="0" y="0" width="272" height="56" rx="28" fill="#06191e" stroke="#38bdf8" stroke-width="1.6" filter="url(#btnGlowLi)" class="glow-pill"/>
+    <circle cx="28" cy="28" r="15" fill="#0a66c2" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
+    <path transform="translate(19.5, 19.5) scale(1.06)" fill="#ffffff" d="M13.63 13.63h-2.37V9.92c0-.88-.02-2.02-1.23-2.02-1.23 0-1.42.96-1.42 1.96v3.77H6.24V6h2.27v1.04h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.85 1.58 2.85 3.63v4.19zM3.56 4.96a1.38 1.38 0 110-2.76 1.38 1.38 0 010 2.76zm1.19 8.67H2.37V6h2.38v7.63z"/>
+    <text x="53" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" class="sans">LinkedIn</text>
+    <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">Bradley Sean Bosinney</text>
+  </g>
+
+  <text x="416" y="122" fill="#94a3b8" fill-opacity="0.5" font-size="10.5" text-anchor="end" class="sans">gitskins.com</text>
+</svg>

@@ -33,7 +33,7 @@
 | Metric | Live Value | Details |
 | :--- | :--- | :--- |
 | **Yearly Contributions** | **95** | Commits, PRs, issues &amp; code reviews over the last 12 months |
-| **Total Commits Authored** | **78** | Tracked across owned &amp; collaborative repositories |
+| **Total Commits Authored** | **80** | Tracked across owned &amp; collaborative repositories |
 | **Active Coding Days** | **19 days** | Peak day: **15 contributions** on `2026-11-03` |
 | **Coding Streaks** | **4d best** | Current active streak: **1d** |
 
@@ -41,14 +41,14 @@
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`72d8dea`](https://github.com/bbosinney-coder/bbosinney-coder/commit/72d8deac48d261aa9d3b58baa77d6fc4288fb6ab) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Delete assets directory | just now |
-| [`914d023`](https://github.com/bbosinney-coder/bbosinney-coder/commit/914d023f162b318ea064285e3b849ec3dfdfd224) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Delete sync-profile.yml | just now |
-| [`cdf87af`](https://github.com/bbosinney-coder/bbosinney-coder/commit/cdf87af0cfd0ec0a6aa0027db8194597182ed532) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 19m ago |
-| [`364836e`](https://github.com/bbosinney-coder/bbosinney-coder/commit/364836ee9a103465486c3310d7b2f302520573bc) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Initial commit | 21m ago |
+| [`01bd89e`](https://github.com/bbosinney-coder/bbosinney-coder/commit/01bd89e66bc27083814e620bbfd3d678e208effb) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 6m ago |
+| [`03e8739`](https://github.com/bbosinney-coder/bbosinney-coder/commit/03e8739af34ab33deff354b4cb89981bc4569752) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add GitHub Actions workflow for profile synchronization | 7m ago |
+| [`72d8dea`](https://github.com/bbosinney-coder/bbosinney-coder/commit/72d8deac48d261aa9d3b58baa77d6fc4288fb6ab) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Delete assets directory | 8m ago |
+| [`914d023`](https://github.com/bbosinney-coder/bbosinney-coder/commit/914d023f162b318ea064285e3b849ec3dfdfd224) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Delete sync-profile.yml | 8m ago |
+| [`cdf87af`](https://github.com/bbosinney-coder/bbosinney-coder/commit/cdf87af0cfd0ec0a6aa0027db8194597182ed532) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 26m ago |
+| [`364836e`](https://github.com/bbosinney-coder/bbosinney-coder/commit/364836ee9a103465486c3310d7b2f302520573bc) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Initial commit | 28m ago |
 | [`9cb6bc5`](https://github.com/Szammam/my-monorepo/commit/9cb6bc57e4e5a54a9dc5197be1bc8162b9395403) | [**Szammam/my-monorepo**](https://github.com/Szammam/my-monorepo) | feat(frontend): implement szAmmAm design system, landing, auth, catalog, and vendor dashboard | 3d ago |
 | [`337459d`](https://github.com/Szammam/my-monorepo/commit/337459dedcef80bab029e7349569816992b4ec7f) | [**Szammam/my-monorepo**](https://github.com/Szammam/my-monorepo) | feat(frontend): add shared Button and TextField UI components | 3d ago |
-| [`ff7df38`](https://github.com/Szammam/my-monorepo/commit/ff7df383008fafda6839be0d446655fcafab7ec4) | [**Szammam/my-monorepo**](https://github.com/Szammam/my-monorepo) | feat(frontend): update layout structure and Polish copy | 3d ago |
-| [`c4bb62d`](https://github.com/Szammam/my-monorepo/commit/c4bb62d768443438e3941319de0ba6476e351d2f) | [**Szammam/my-monorepo**](https://github.com/Szammam/my-monorepo) | feat(frontend): add typed API client, error handling, and unit tests | 3d ago |
 
 </details>
 
@@ -68,12 +68,36 @@
 | Category | Count | Live Breakdown |
 | :--- | :---: | :--- |
 | **Repositories Worked On** | **5** | **1** owned public repos + **4** collaborative/org repos |
-| **Commits Done** | **78** | Live commit count authored by `@bbosinney-coder` |
+| **Commits Done** | **80** | Live commit count authored by `@bbosinney-coder` |
 | **New Projects Started (2026)** | **5** | Repositories initialized &amp; built in 2026 |
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 1** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-11-28 09:53 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-11-28 09:59 UTC</code></sub>
+
+</details>
+
+## ⚔️ Tech Arsenal
+
+<p align="center">
+  <a href="https://github.com/bbosinney-coder?tab=repositories" title="Top 6 Most Used Technologies: TypeScript, HTML5, CSS3, JavaScript, Git, GitHub">
+    <img src="./assets/tech-arsenal.svg" alt="Tech Arsenal: TypeScript, HTML5, CSS3, JavaScript, Git, GitHub" height="52" />
+  </a>
+</p>
+
+<details>
+<summary><b>🛠️ Top 6 Most-Used Stack Breakdown (Click to expand)</b></summary>
+
+<br />
+
+| Rank | Technology | Used Across | Share / Role |
+| :---: | :--- | :---: | :--- |
+| **#1** | **TypeScript** | 3 repos | 12% of repo code |
+| **#2** | **HTML5** | 3 repos | 83% of repo code |
+| **#3** | **CSS3** | 3 repos | 4% of repo code |
+| **#4** | **JavaScript** | 3 repos | 1% of repo code |
+| **#5** | **Git** | 5 repos | Core version control & CI/CD workflow |
+| **#6** | **GitHub** | 5 repos | Core version control & CI/CD workflow |
 
 </details>
 
@@ -126,8 +150,8 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟢 Active | `JavaScript` | **4** | ★ 0 | just now | Delete assets directory |
-| [**Szammam/my-monorepo**](https://github.com/Szammam/my-monorepo) | 🟢 Active | `TypeScript` | **6** | ★ 0 | 2d ago | feat(frontend): implement szAmmAm design system, landing,… |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟢 Active | `JavaScript` | **6** | ★ 0 | 6m ago | Add files via upload |
+| [**Szammam/my-monorepo**](https://github.com/Szammam/my-monorepo) | 🟢 Active | `TypeScript` | **6** | ★ 0 | 3d ago | feat(frontend): implement szAmmAm design system, landing,… |
 | [**Szammam/szammam-frontend**](https://github.com/Szammam/szammam-frontend) | 🟢 Active | `TypeScript` | **16** | ★ 0 | 8d ago | Merge pull request #7 from Szammam/feat/szam-6-dockerfile |
 | [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟢 Active | `HTML` | **37** | ★ 0 | 15d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
 | [**AndriiSynytsia/Merito_Tap**](https://github.com/AndriiSynytsia/Merito_Tap) | 🔵 Maintained | `Java` | **15** | ★ 0 | 1mo ago | Merito_Tap! is an interactive mini-game developed as part… |
@@ -137,13 +161,16 @@
 ## Visit
 
 <p align="center">
-  <a href="https://github.com/bbosinney-coder">
-    <img src="./assets/visit.svg" alt="GitHub @bbosinney-coder" width="100%" />
+  <a href="https://github.com/bbosinney-coder" title="Visit GitHub @bbosinney-coder">
+    <img src="./assets/visit-github.svg" alt="GitHub @bbosinney-coder" width="49%" />
+  </a>
+  <a href="https://www.linkedin.com/in/bradley-sean-bosinney-08044b430" title="Visit LinkedIn - Bradley Sean Bosinney">
+    <img src="./assets/visit-linkedin.svg" alt="LinkedIn Bradley Sean Bosinney" width="49%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bbosinney-coder"><b>GitHub</b></a> · <a href="https://github.com/bbosinney-coder?tab=repositories"><b>Repositories</b></a> · <a href="#top"><b>Back to Top ↑</b></a>
+  <a href="https://github.com/bbosinney-coder"><b>GitHub</b></a> · <a href="https://www.linkedin.com/in/bradley-sean-bosinney-08044b430"><b>LinkedIn</b></a> · <a href="https://github.com/bbosinney-coder?tab=repositories"><b>Repositories</b></a> · <a href="#top"><b>Back to Top ↑</b></a>
 </p>
 
 <p align="center">

@@ -7,6 +7,39 @@ const ROOT = path.resolve(__dirname, "..");
 const ASSETS_DIR = path.join(ROOT, "assets");
 
 const USER = process.env.GH_USER || "bbosinney-coder";
+const SKILL_ICON_MAP = {
+  typescript: { id: "ts", label: "TypeScript", bg: "#007ACC", fg: "#ffffff", short: "TS" },
+  javascript: { id: "js", label: "JavaScript", bg: "#F0DB4F", fg: "#323330", short: "JS" },
+  html: { id: "html", label: "HTML5", bg: "#E44D26", fg: "#ffffff", short: "HTML" },
+  css: { id: "css", label: "CSS3", bg: "#264DE4", fg: "#ffffff", short: "CSS" },
+  python: { id: "py", label: "Python", bg: "#3776AB", fg: "#FFD43B", short: "PY" },
+  java: { id: "java", label: "Java", bg: "#242938", fg: "#f89820", short: "JAVA" },
+  "c#": { id: "cs", label: "C#", bg: "#68217A", fg: "#ffffff", short: "C#" },
+  "c++": { id: "cpp", label: "C++", bg: "#00599C", fg: "#ffffff", short: "C++" },
+  c: { id: "c", label: "C", bg: "#283593", fg: "#ffffff", short: "C" },
+  go: { id: "go", label: "Go", bg: "#00ADD8", fg: "#ffffff", short: "GO" },
+  rust: { id: "rust", label: "Rust", bg: "#242938", fg: "#DEA584", short: "RS" },
+  php: { id: "php", label: "PHP", bg: "#777BB4", fg: "#ffffff", short: "PHP" },
+  ruby: { id: "ruby", label: "Ruby", bg: "#CC342D", fg: "#ffffff", short: "RB" },
+  swift: { id: "swift", label: "Swift", bg: "#F05138", fg: "#ffffff", short: "SW" },
+  kotlin: { id: "kotlin", label: "Kotlin", bg: "#7F52FF", fg: "#ffffff", short: "KT" },
+  dart: { id: "dart", label: "Dart", bg: "#0175C2", fg: "#ffffff", short: "DT" },
+  vue: { id: "vue", label: "Vue", bg: "#242938", fg: "#41B883", short: "VUE" },
+  svelte: { id: "svelte", label: "Svelte", bg: "#FF3E00", fg: "#ffffff", short: "SV" },
+  scss: { id: "sass", label: "Sass", bg: "#CD6799", fg: "#ffffff", short: "SASS" },
+  dockerfile: { id: "docker", label: "Docker", bg: "#2496ED", fg: "#ffffff", short: "DKR" },
+  shell: { id: "bash", label: "Bash", bg: "#242938", fg: "#4EAA25", short: "SH" },
+  powershell: { id: "powershell", label: "PowerShell", bg: "#012456", fg: "#ffffff", short: "PS" },
+  luau: { id: "lua", label: "Luau / Lua", bg: "#000080", fg: "#ffffff", short: "LUA" },
+  lua: { id: "lua", label: "Lua", bg: "#000080", fg: "#ffffff", short: "LUA" },
+  react: { id: "react", label: "React", bg: "#242938", fg: "#61DAFB", short: "JSX" },
+  nodejs: { id: "nodejs", label: "Node.js", bg: "#242938", fg: "#8CC84B", short: "NODE" },
+  git: { id: "git", label: "Git", bg: "#F05032", fg: "#ffffff", short: "GIT" },
+  github: { id: "github", label: "GitHub", bg: "#242938", fg: "#ffffff", short: "GH" },
+};
+const LINKEDIN_URL =
+  process.env.LINKEDIN_URL || "https://www.linkedin.com/in/bradley-sean-bosinney-08044b430";
+const LINKEDIN_HANDLE = process.env.LINKEDIN_NAME || "Bradley Sean Bosinney";
 const DISPLAY_NAME_FALLBACK = "Bradley_Bos";
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || "";
 
@@ -354,6 +387,84 @@ async function fetchProfileAndProjects(username) {
     allRepos.reduce((s, r) => s + (r.userCommitsSampled || 0), 0)
   );
 
+  // Fetch per-repo language breakdowns across active repositories to compute Top 6 Tech Arsenal
+  const langStats = new Map();
+  const nonProfileTargets = allRepos.filter((r) => !r.isProfileRepo).slice(0, 12);
+  await Promise.all(
+    nonProfileTargets.map(async (entry) => {
+      try {
+        const langs = await fetchJson(`https://api.github.com/repos/${entry.fullName}/languages`);
+        for (const [langName, bytes] of Object.entries(langs || {})) {
+          const key = langName.toLowerCase();
+          if (!SKILL_ICON_MAP[key]) continue;
+          const prev = langStats.get(key) || {
+            key,
+            ...SKILL_ICON_MAP[key],
+            bytes: 0,
+            repoCount: 0,
+            primaryCount: 0,
+          };
+          prev.bytes += Number(bytes) || 0;
+          prev.repoCount += 1;
+          if ((entry.language || "").toLowerCase() === key) {
+            prev.primaryCount += 1;
+          }
+          langStats.set(key, prev);
+        }
+      } catch {
+        const fallbackKey = (entry.language || "").toLowerCase();
+        if (SKILL_ICON_MAP[fallbackKey]) {
+          const prev = langStats.get(fallbackKey) || {
+            key: fallbackKey,
+            ...SKILL_ICON_MAP[fallbackKey],
+            bytes: 1000,
+            repoCount: 0,
+            primaryCount: 0,
+          };
+          prev.repoCount += 1;
+          prev.primaryCount += 1;
+          langStats.set(fallbackKey, prev);
+        }
+      }
+    })
+  );
+
+  // Rank top 4 languages/tech used most across repos, then always include Git & GitHub to make Top 6
+  const rankedLangs = [...langStats.values()]
+    .filter((item) => item.id !== "git" && item.id !== "github")
+    .sort((a, b) => {
+      const scoreA = a.repoCount * 10 + a.primaryCount * 6 + Math.log10(a.bytes + 1);
+      const scoreB = b.repoCount * 10 + b.primaryCount * 6 + Math.log10(b.bytes + 1);
+      return scoreB - scoreA;
+    });
+
+  const seenSkillIds = new Set();
+  const topFourTech = [];
+  for (const item of rankedLangs) {
+    if (!seenSkillIds.has(item.id)) {
+      seenSkillIds.add(item.id);
+      topFourTech.push(item);
+    }
+    if (topFourTech.length === 4) break;
+  }
+
+  const fallbackDefaults = ["typescript", "javascript", "html", "css"];
+  for (const fb of fallbackDefaults) {
+    if (topFourTech.length >= 4) break;
+    const info = SKILL_ICON_MAP[fb];
+    if (!seenSkillIds.has(info.id)) {
+      seenSkillIds.add(info.id);
+      topFourTech.push({ key: fb, ...info, bytes: 0, repoCount: 0, primaryCount: 0 });
+    }
+  }
+
+  const techArsenal = [
+    ...topFourTech,
+    { key: "git", ...SKILL_ICON_MAP.git, bytes: 0, repoCount: totalReposWorkedOn, primaryCount: 0, alwaysIncluded: true },
+    { key: "github", ...SKILL_ICON_MAP.github, bytes: 0, repoCount: totalReposWorkedOn, primaryCount: 0, alwaysIncluded: true },
+  ];
+  const totalLangBytes = [...langStats.values()].reduce((s, l) => s + l.bytes, 0);
+
   return {
     username,
     displayName: userProfile.name || DISPLAY_NAME_FALLBACK,
@@ -369,6 +480,9 @@ async function fetchProfileAndProjects(username) {
     allRepos,
     activeProjects,
     recentCommits,
+    techArsenal,
+    rankedLangs,
+    totalLangBytes,
   };
 }
 
@@ -940,8 +1054,108 @@ function generateSingleProjectCardSvg(proj, idx, totalCommits) {
 `;
 }
 
-function generateVisitSvg({ username }) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="Visit GitHub @${escapeXml(username)}">
+function generateVisitGithubSvg({ username }) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 132" width="442" height="132" role="img" aria-label="Visit GitHub @${escapeXml(username)}">
+  <defs>
+    <linearGradient id="visOuterGh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b463d"/>
+      <stop offset="50%" stop-color="#0a2e30"/>
+      <stop offset="100%" stop-color="#0f2b3c"/>
+    </linearGradient>
+    <linearGradient id="visInnerGh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062221" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="visBorderGh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+    </linearGradient>
+    <filter id="btnGlowGh" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes pillGlow {
+        0%, 100% { stroke-opacity: 0.65; }
+        50% { stroke-opacity: 1; }
+      }
+      .glow-pill { animation: pillGlow 2.6s ease-in-out infinite; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="438" height="128" rx="18" fill="url(#visOuterGh)" stroke="url(#visBorderGh)" stroke-width="1.5"/>
+  <rect x="20" y="22" width="402" height="88" rx="14" fill="url(#visInnerGh)" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Centered Glowing GitHub Pill Button -->
+  <g transform="translate(103, 38)">
+    <rect x="0" y="0" width="236" height="56" rx="28" fill="#06191e" stroke="#5eead4" stroke-width="1.6" filter="url(#btnGlowGh)" class="glow-pill"/>
+    <circle cx="28" cy="28" r="15" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+    <path transform="translate(18, 18) scale(1.25)" fill="#ffffff" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+    <text x="53" y="24" fill="#5eead4" font-size="11.5" font-weight="700" class="sans">GitHub</text>
+    <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">@${escapeXml(username)}</text>
+  </g>
+
+  <text x="416" y="122" fill="#94a3b8" fill-opacity="0.5" font-size="10.5" text-anchor="end" class="sans">gitskins.com</text>
+</svg>
+`;
+}
+
+function generateVisitLinkedinSvg({ linkedinName }) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 132" width="442" height="132" role="img" aria-label="Visit LinkedIn ${escapeXml(linkedinName)}">
+  <defs>
+    <linearGradient id="visOuterLi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b463d"/>
+      <stop offset="50%" stop-color="#0a2e30"/>
+      <stop offset="100%" stop-color="#0f2b3c"/>
+    </linearGradient>
+    <linearGradient id="visInnerLi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062221" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="visBorderLi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.52"/>
+    </linearGradient>
+    <filter id="btnGlowLi" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      @keyframes pillGlow {
+        0%, 100% { stroke-opacity: 0.65; }
+        50% { stroke-opacity: 1; }
+      }
+      .glow-pill { animation: pillGlow 2.6s ease-in-out 0.6s infinite; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="438" height="128" rx="18" fill="url(#visOuterLi)" stroke="url(#visBorderLi)" stroke-width="1.5"/>
+  <rect x="20" y="22" width="402" height="88" rx="14" fill="url(#visInnerLi)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1"/>
+
+  <!-- Centered Glowing LinkedIn Pill Button -->
+  <g transform="translate(85, 38)">
+    <rect x="0" y="0" width="272" height="56" rx="28" fill="#06191e" stroke="#38bdf8" stroke-width="1.6" filter="url(#btnGlowLi)" class="glow-pill"/>
+    <circle cx="28" cy="28" r="15" fill="#0a66c2" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
+    <path transform="translate(19.5, 19.5) scale(1.06)" fill="#ffffff" d="M13.63 13.63h-2.37V9.92c0-.88-.02-2.02-1.23-2.02-1.23 0-1.42.96-1.42 1.96v3.77H6.24V6h2.27v1.04h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.85 1.58 2.85 3.63v4.19zM3.56 4.96a1.38 1.38 0 110-2.76 1.38 1.38 0 010 2.76zm1.19 8.67H2.37V6h2.38v7.63z"/>
+    <text x="53" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" class="sans">LinkedIn</text>
+    <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">${escapeXml(truncate(linkedinName, 24))}</text>
+  </g>
+
+  <text x="416" y="122" fill="#94a3b8" fill-opacity="0.5" font-size="10.5" text-anchor="end" class="sans">gitskins.com</text>
+</svg>
+`;
+}
+
+function generateVisitSvg({ username, linkedinName = LINKEDIN_HANDLE }) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="Visit GitHub @${escapeXml(username)} and LinkedIn ${escapeXml(linkedinName)}">
   <defs>
     <linearGradient id="visOuter" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b463d"/>
@@ -976,16 +1190,59 @@ function generateVisitSvg({ username }) {
   <rect x="2" y="2" width="896" height="128" rx="18" fill="url(#visOuter)" stroke="url(#visBorder)" stroke-width="1.5"/>
   <rect x="24" y="22" width="852" height="88" rx="14" fill="url(#visInner)" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
 
-  <!-- Centered Glowing GitHub Pill Button -->
-  <g transform="translate(342, 38)">
-    <rect x="0" y="0" width="216" height="56" rx="28" fill="#06191e" stroke="#5eead4" stroke-width="1.6" filter="url(#btnGlow)" class="glow-pill"/>
+  <g transform="translate(178, 38)">
+    <rect x="0" y="0" width="236" height="56" rx="28" fill="#06191e" stroke="#5eead4" stroke-width="1.6" filter="url(#btnGlow)" class="glow-pill"/>
     <circle cx="28" cy="28" r="15" fill="#1e293b" stroke="#475569" stroke-width="1"/>
     <path transform="translate(18, 18) scale(1.25)" fill="#ffffff" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
     <text x="53" y="24" fill="#5eead4" font-size="11.5" font-weight="700" class="sans">GitHub</text>
     <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">@${escapeXml(username)}</text>
   </g>
 
+  <g transform="translate(446, 38)">
+    <rect x="0" y="0" width="276" height="56" rx="28" fill="#06191e" stroke="#38bdf8" stroke-width="1.6" filter="url(#btnGlow)" class="glow-pill"/>
+    <circle cx="28" cy="28" r="15" fill="#0a66c2" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1"/>
+    <path transform="translate(19.5, 19.5) scale(1.06)" fill="#ffffff" d="M13.63 13.63h-2.37V9.92c0-.88-.02-2.02-1.23-2.02-1.23 0-1.42.96-1.42 1.96v3.77H6.24V6h2.27v1.04h.03c.32-.6 1.09-1.23 2.24-1.23 2.4 0 2.85 1.58 2.85 3.63v4.19zM3.56 4.96a1.38 1.38 0 110-2.76 1.38 1.38 0 010 2.76zm1.19 8.67H2.37V6h2.38v7.63z"/>
+    <text x="53" y="24" fill="#38bdf8" font-size="11.5" font-weight="700" class="sans">LinkedIn</text>
+    <text x="53" y="41" fill="#ffffff" font-size="13.5" font-weight="800" class="sans">${escapeXml(truncate(linkedinName, 24))}</text>
+  </g>
+
   <text x="868" y="122" fill="#94a3b8" fill-opacity="0.5" font-size="11" text-anchor="end" class="sans">gitskins.com</text>
+</svg>
+`;
+}
+
+async function generateTechArsenalSvg(techArsenal) {
+  const iconIds = techArsenal.map((t) => t.id).join(",");
+  try {
+    const res = await fetch(`https://skillicons.dev/icons?i=${iconIds}`, {
+      headers: { "User-Agent": `${USER}-profile-sync` },
+    });
+    if (res.ok) {
+      const svgText = await res.text();
+      if (svgText.includes("<svg")) {
+        return svgText;
+      }
+    }
+  } catch {
+    // Fallback to clean built-in rounded-square icons below if offline
+  }
+
+  const size = 48;
+  const gap = 10;
+  const totalWidth = techArsenal.length * size + (techArsenal.length - 1) * gap;
+  const tiles = techArsenal
+    .map((t, idx) => {
+      const x = idx * (size + gap);
+      return `  <g transform="translate(${x}, 0)">
+    <title>${escapeXml(t.label)}</title>
+    <rect x="0" y="0" width="${size}" height="${size}" rx="11" fill="${t.bg}"/>
+    <text x="${size / 2}" y="30" fill="${t.fg}" font-size="14" font-weight="800" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">${escapeXml(t.short)}</text>
+  </g>`;
+    })
+    .join("\n");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${totalWidth} ${size}" width="${totalWidth}" height="${size}" role="img" aria-label="Tech Arsenal">
+${tiles}
 </svg>
 `;
 }
@@ -1024,6 +1281,8 @@ function generateMarkdown({ profile, calendar }) {
     activeProjects,
     allRepos,
     recentCommits,
+    techArsenal = [],
+    totalLangBytes = 0,
   } = profile;
   const { totalContributions, activeDays, busiestDay, longestStreak, currentStreak } = calendar;
   const currentYear = new Date().getUTCFullYear();
@@ -1144,6 +1403,36 @@ ${recentCommitRows || "| — | — | No public commits found yet | — |"}
 
 </details>
 
+## ⚔️ Tech Arsenal
+
+<p align="center">
+  <a href="https://github.com/${username}?tab=repositories" title="Top 6 Most Used Technologies: ${escapeXml(techArsenal.map((t) => t.label).join(", "))}">
+    <img src="./assets/tech-arsenal.svg" alt="Tech Arsenal: ${escapeXml(techArsenal.map((t) => t.label).join(", "))}" height="52" />
+  </a>
+</p>
+
+<details>
+<summary><b>🛠️ Top 6 Most-Used Stack Breakdown (Click to expand)</b></summary>
+
+<br />
+
+| Rank | Technology | Used Across | Share / Role |
+| :---: | :--- | :---: | :--- |
+${techArsenal
+  .map((t, i) => {
+    const pct =
+      !t.alwaysIncluded && totalLangBytes > 0 && t.bytes > 0
+        ? `${Math.max(1, Math.round((t.bytes / totalLangBytes) * 100))}% of repo code`
+        : t.alwaysIncluded
+          ? "Core version control & CI/CD workflow"
+          : "Active stack";
+    const usedIn = `${t.repoCount} ${t.repoCount === 1 ? "repo" : "repos"}`;
+    return `| **#${i + 1}** | **${t.label}** | ${usedIn} | ${pct} |`;
+  })
+  .join("\n")}
+
+</details>
+
 ## Landmarks
 
 <p align="center">
@@ -1177,13 +1466,16 @@ ${allRepoRows}
 ## Visit
 
 <p align="center">
-  <a href="https://github.com/${username}">
-    <img src="./assets/visit.svg" alt="GitHub @${username}" width="100%" />
+  <a href="https://github.com/${username}" title="Visit GitHub @${username}">
+    <img src="./assets/visit-github.svg" alt="GitHub @${username}" width="49%" />
+  </a>
+  <a href="${LINKEDIN_URL}" title="Visit LinkedIn - ${escapeXml(LINKEDIN_HANDLE)}">
+    <img src="./assets/visit-linkedin.svg" alt="LinkedIn ${escapeXml(LINKEDIN_HANDLE)}" width="49%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/${username}"><b>GitHub</b></a> · <a href="https://github.com/${username}?tab=repositories"><b>Repositories</b></a> · <a href="#top"><b>Back to Top ↑</b></a>
+  <a href="https://github.com/${username}"><b>GitHub</b></a> · <a href="${LINKEDIN_URL}"><b>LinkedIn</b></a> · <a href="https://github.com/${username}?tab=repositories"><b>Repositories</b></a> · <a href="#top"><b>Back to Top ↑</b></a>
 </p>
 
 <p align="center">
@@ -1223,7 +1515,10 @@ async function main() {
     activeProjects: profile.activeProjects,
     totalCommits: profile.totalCommits,
   });
-  const visitSvg = generateVisitSvg({ username: USER });
+  const visitSvg = generateVisitSvg({ username: USER, linkedinName: LINKEDIN_HANDLE });
+  const visitGithubSvg = generateVisitGithubSvg({ username: USER });
+  const visitLinkedinSvg = generateVisitLinkedinSvg({ linkedinName: LINKEDIN_HANDLE });
+  const techArsenalSvg = await generateTechArsenalSvg(profile.techArsenal);
 
   const currentYear = new Date().getUTCFullYear();
   const writes = [
@@ -1231,7 +1526,10 @@ async function main() {
     fs.writeFile(path.join(ASSETS_DIR, "contribution-city.svg"), citySvg, "utf8"),
     fs.writeFile(path.join(ASSETS_DIR, "profile-signal.svg"), signalSvg, "utf8"),
     fs.writeFile(path.join(ASSETS_DIR, "landmarks.svg"), landmarksSvg, "utf8"),
+    fs.writeFile(path.join(ASSETS_DIR, "tech-arsenal.svg"), techArsenalSvg, "utf8"),
     fs.writeFile(path.join(ASSETS_DIR, "visit.svg"), visitSvg, "utf8"),
+    fs.writeFile(path.join(ASSETS_DIR, "visit-github.svg"), visitGithubSvg, "utf8"),
+    fs.writeFile(path.join(ASSETS_DIR, "visit-linkedin.svg"), visitLinkedinSvg, "utf8"),
     fs.writeFile(
       path.join(ASSETS_DIR, "nav-city.svg"),
       generateNavPillSvg({ label: "Skyline", value: `${calendar.totalContributions} contribs`, accent: "#2dd4bf", width: 206 }),
