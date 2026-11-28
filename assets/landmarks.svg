@@ -123,8 +123,8 @@
     <g transform="translate(364, 102)">
       <circle cx="0" cy="0" r="24" fill="none" stroke="#23163d" stroke-width="6.5"/>
       <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
-              stroke-dasharray="69.4 150.8" transform="rotate(-90)"/>
-      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">46%</text>
+              stroke-dasharray="67.9 150.8" transform="rotate(-90)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">45%</text>
     </g>
   </g>
 
@@ -153,8 +153,8 @@
     <g transform="translate(364, 102)">
       <circle cx="0" cy="0" r="24" fill="none" stroke="#23163d" stroke-width="6.5"/>
       <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
-              stroke-dasharray="28.7 150.8" transform="rotate(-90)"/>
-      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">19%</text>
+              stroke-dasharray="27.1 150.8" transform="rotate(-90)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">18%</text>
     </g>
   </g>
 </svg>
