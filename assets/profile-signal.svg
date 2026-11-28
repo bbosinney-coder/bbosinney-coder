@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="Profile Signal Live GitHub Stats">
+  <defs>
+    <linearGradient id="sigOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b463d"/>
+      <stop offset="50%" stop-color="#0a2e30"/>
+      <stop offset="100%" stop-color="#0f2b3c"/>
+    </linearGradient>
+    <linearGradient id="sigInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062221" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#091a24" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="sigBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+    </linearGradient>
+    <style>
+      @keyframes barPulse {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; filter: brightness(1.2); }
+      }
+      .bar-anim { animation: barPulse 2.8s ease-in-out infinite; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="260" rx="18" fill="url(#sigOuter)" stroke="url(#sigBorder)" stroke-width="1.5"/>
+  <rect x="24" y="22" width="852" height="218" rx="14" fill="url(#sigInner)" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Header -->
+  <text x="48" y="62" fill="#ffffff" font-size="28" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans">Profile Signal</text>
+  <text x="48" y="84" fill="#2dd4bf" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans">Live GitHub stats</text>
+
+  <!-- Card 1: Stars -->
+  <g transform="translate(46, 100)">
+    <rect x="0" y="0" width="188" height="122" rx="14" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="18" y="34" fill="#99f6e4" font-size="13.5" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans">Stars</text>
+    <text x="18" y="78" fill="#2dd4bf" font-size="38" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans"><!-- STARS_START -->0<!-- STARS_END --></text>
+    <rect x="18" y="98" width="152" height="6" rx="3" fill="#1e293b"/>
+    <rect x="18" y="98" width="12" height="6" rx="3" fill="#2dd4bf" class="bar-anim"/>
+  </g>
+
+  <!-- Card 2: Contributions -->
+  <g transform="translate(252, 100)">
+    <rect x="0" y="0" width="188" height="122" rx="14" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="18" y="34" fill="#99f6e4" font-size="13.5" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans">Contributions</text>
+    <text x="18" y="78" fill="#a78bfa" font-size="38" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans"><!-- CONTRIB_START -->88<!-- CONTRIB_END --></text>
+    <rect x="18" y="98" width="152" height="6" rx="3" fill="#1e293b"/>
+    <rect x="18" y="98" width="144" height="6" rx="3" fill="#a78bfa" class="bar-anim"/>
+  </g>
+
+  <!-- Card 3: Repos -->
+  <g transform="translate(458, 100)">
+    <rect x="0" y="0" width="188" height="122" rx="14" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="18" y="34" fill="#99f6e4" font-size="13.5" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans">Repos</text>
+    <text x="18" y="78" fill="#60a5fa" font-size="38" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans"><!-- REPOS_START -->0<!-- REPOS_END --></text>
+    <rect x="18" y="98" width="152" height="6" rx="3" fill="#1e293b"/>
+    <rect x="18" y="98" width="12" height="6" rx="3" fill="#60a5fa" class="bar-anim"/>
+  </g>
+
+  <!-- Card 4: Followers -->
+  <g transform="translate(664, 100)">
+    <rect x="0" y="0" width="188" height="122" rx="14" fill="#041819" fill-opacity="0.88" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="18" y="34" fill="#99f6e4" font-size="13.5" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans">Followers</text>
+    <text x="18" y="78" fill="#38bdf8" font-size="38" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" class="sans"><!-- FOLLOWERS_START -->1<!-- FOLLOWERS_END --></text>
+    <rect x="18" y="98" width="152" height="6" rx="3" fill="#1e293b"/>
+    <rect x="18" y="98" width="14" height="6" rx="3" fill="#38bdf8" class="bar-anim"/>
+  </g>
+</svg>
