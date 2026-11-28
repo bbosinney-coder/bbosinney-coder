@@ -1,0 +1,44 @@
+name: Sync Contribution City & Interactive READbb
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches: [main, master]
+    paths-ignore:
+      - "assets/**"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch live GitHub stats, commits, repos & regenerate SVGs + READbb.md
+        env:
+          GH_USER: bbosinney-coder
+          # Optional: add a Personal Access Token named PROFILE_TOKEN in repo Secrets to include private repos/commits too
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-profile.mjs
+
+      - name: Commit and push updated profile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ READbb.md README.md
+          if git diff --staged --quiet; then
+            echo "No profile changes detected."
+          else
+            git commit -m "chore(profile): sync live contributions, commits, repos, and active projects"
+            git push
+          fi
