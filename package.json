@@ -1,0 +1,10 @@
+{
+  "name": "bbosinney-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dynamic Contribution City profile & interactive READbb.md for @bbosinney-coder",
+  "scripts": {
+    "sync": "node scripts/sync-profile.mjs"
+  }
+}

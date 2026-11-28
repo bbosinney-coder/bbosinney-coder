@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 484" width="900" height="484" role="img" aria-label="Projects List - 4 active projects">
+  <defs>
+    <linearGradient id="landBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b463d"/>
+      <stop offset="50%" stop-color="#0a2e30"/>
+      <stop offset="100%" stop-color="#0f2b3c"/>
+    </linearGradient>
+    <linearGradient id="landBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#38bdf8" stroke-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <style>
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.15; }
+      }
+      @keyframes statusPulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      .cursor { animation: blink 1.15s step-end infinite; }
+      .dot { animation: statusPulse 2.4s ease-in-out infinite; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="480" rx="18" fill="url(#landBg)" stroke="url(#landBorder)" stroke-width="1.5"/>
+
+  <!-- Top Terminal Bar -->
+  <text x="32" y="42" fill="#5eead4" font-size="13.5" font-weight="700" letter-spacing="1.6" class="mono">PROJECTS.LIST</text>
+  <text x="190" y="42" fill="#99f6e4" fill-opacity="0.65" font-size="12.5" class="mono">./projects.sh --active --live</text>
+  <text x="866" y="42" fill="#5eead4" fill-opacity="0.82" font-size="12.5" text-anchor="end" class="mono">4 active projects</text>
+  <line x1="30" y1="56" x2="870" y2="56" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Project Card 1: Szammam/my-monorepo -->
+  <g transform="translate(30, 80)">
+    <rect x="0" y="0" width="412" height="178" rx="12" fill="#061d21" fill-opacity="0.92" stroke="#2dd4bf" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="16" y="24" fill="#5eead4" font-size="12" class="mono">• Szammam/my-monorepo</text>
+    <circle cx="394" cy="20" r="4" fill="#34d399" class="dot"/>
+    <line x1="1" y1="36" x2="411" y2="36" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">my-monorepo <tspan fill="#2dd4bf" class="cursor">_</tspan></text>
+    <text x="18" y="90" fill="#99f6e4" fill-opacity="0.8" font-size="12" class="mono">Latest: feat(frontend): implement</text>
+    <text x="18" y="107" fill="#99f6e4" fill-opacity="0.75" font-size="12" class="mono">szAmmAm design system, landing, auth,…</text>
+
+    <!-- Tag pills -->
+    <rect x="18" y="120" width="106" height="22" rx="11" fill="#0d3534" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="71.0" y="135" fill="#5eead4" font-size="11" text-anchor="middle" class="mono">TypeScript</text>
+
+    <rect x="132" y="120" width="96" height="22" rx="11" fill="#0a2536" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="180.0" y="135" fill="#93c5fd" font-size="11" text-anchor="middle" class="mono">6 commits</text>
+
+    <!-- Footer -->
+    <text x="18" y="161" fill="#60a5fa" font-size="12" class="mono">★ <tspan fill="#e2e8f0" font-weight="700">0</tspan>  <tspan fill="#94a3b8" font-size="11.5">updated 2d ago</tspan></text>
+
+    <!-- Activity Share Ring -->
+    <g transform="translate(364, 102)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
+              stroke-dasharray="18.1 150.8" transform="rotate(-90)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">12%</text>
+    </g>
+  </g>
+
+  <!-- Project Card 2: Szammam/szammam-frontend -->
+  <g transform="translate(458, 80)">
+    <rect x="0" y="0" width="412" height="178" rx="12" fill="#061d21" fill-opacity="0.92" stroke="#2dd4bf" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="16" y="24" fill="#5eead4" font-size="12" class="mono">• Szammam/szammam-frontend</text>
+    <circle cx="394" cy="20" r="4" fill="#38bdf8" class="dot"/>
+    <line x1="1" y1="36" x2="411" y2="36" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">szammam-frontend <tspan fill="#2dd4bf" class="cursor">_</tspan></text>
+    <text x="18" y="90" fill="#99f6e4" fill-opacity="0.8" font-size="12" class="mono">Latest: Merge pull request #7 from</text>
+    <text x="18" y="107" fill="#99f6e4" fill-opacity="0.75" font-size="12" class="mono">Szammam/feat/szam-6-dockerfile</text>
+
+    <!-- Tag pills -->
+    <rect x="18" y="120" width="106" height="22" rx="11" fill="#0d3534" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="71.0" y="135" fill="#5eead4" font-size="11" text-anchor="middle" class="mono">TypeScript</text>
+
+    <rect x="132" y="120" width="96" height="22" rx="11" fill="#0a2536" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="180.0" y="135" fill="#93c5fd" font-size="11" text-anchor="middle" class="mono">16 commits</text>
+
+    <!-- Footer -->
+    <text x="18" y="161" fill="#60a5fa" font-size="12" class="mono">★ <tspan fill="#e2e8f0" font-weight="700">0</tspan>  <tspan fill="#94a3b8" font-size="11.5">updated 8d ago</tspan></text>
+
+    <!-- Activity Share Ring -->
+    <g transform="translate(364, 102)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
+              stroke-dasharray="31.7 150.8" transform="rotate(-90)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">21%</text>
+    </g>
+  </g>
+
+  <!-- Project Card 3: AndriiSynytsia/MI-Wardrobe -->
+  <g transform="translate(30, 278)">
+    <rect x="0" y="0" width="412" height="178" rx="12" fill="#061d21" fill-opacity="0.92" stroke="#2dd4bf" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="16" y="24" fill="#5eead4" font-size="12" class="mono">• AndriiSynytsia/MI-Wardrobe</text>
+    <circle cx="394" cy="20" r="4" fill="#a78bfa" class="dot"/>
+    <line x1="1" y1="36" x2="411" y2="36" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">MI-Wardrobe <tspan fill="#2dd4bf" class="cursor">_</tspan></text>
+    <text x="18" y="90" fill="#99f6e4" fill-opacity="0.8" font-size="12" class="mono">Latest: Redesign Mi Wardrobe: 3D</text>
+    <text x="18" y="107" fill="#99f6e4" fill-opacity="0.75" font-size="12" class="mono">z-fighting fix, bilingual EN/PL syste…</text>
+
+    <!-- Tag pills -->
+    <rect x="18" y="120" width="76" height="22" rx="11" fill="#0d3534" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="56.0" y="135" fill="#5eead4" font-size="11" text-anchor="middle" class="mono">HTML</text>
+
+    <rect x="102" y="120" width="96" height="22" rx="11" fill="#0a2536" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="150.0" y="135" fill="#93c5fd" font-size="11" text-anchor="middle" class="mono">37 commits</text>
+
+    <!-- Footer -->
+    <text x="18" y="161" fill="#60a5fa" font-size="12" class="mono">★ <tspan fill="#e2e8f0" font-weight="700">0</tspan>  <tspan fill="#94a3b8" font-size="11.5">updated 15d ago</tspan></text>
+
+    <!-- Activity Share Ring -->
+    <g transform="translate(364, 102)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
+              stroke-dasharray="73.9 150.8" transform="rotate(-90)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">49%</text>
+    </g>
+  </g>
+
+  <!-- Project Card 4: AndriiSynytsia/Merito_Tap -->
+  <g transform="translate(458, 278)">
+    <rect x="0" y="0" width="412" height="178" rx="12" fill="#061d21" fill-opacity="0.92" stroke="#2dd4bf" stroke-opacity="0.34" stroke-width="1"/>
+    <text x="16" y="24" fill="#5eead4" font-size="12" class="mono">• AndriiSynytsia/Merito_Tap</text>
+    <circle cx="394" cy="20" r="4" fill="#a78bfa" class="dot"/>
+    <line x1="1" y1="36" x2="411" y2="36" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1"/>
+
+    <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">Merito_Tap <tspan fill="#2dd4bf" class="cursor">_</tspan></text>
+    <text x="18" y="90" fill="#99f6e4" fill-opacity="0.8" font-size="12" class="mono">Merito_Tap! is an interactive</text>
+    <text x="18" y="107" fill="#99f6e4" fill-opacity="0.75" font-size="12" class="mono">mini-game developed as part of a prog…</text>
+
+    <!-- Tag pills -->
+    <rect x="18" y="120" width="76" height="22" rx="11" fill="#0d3534" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="56.0" y="135" fill="#5eead4" font-size="11" text-anchor="middle" class="mono">Java</text>
+
+    <rect x="102" y="120" width="96" height="22" rx="11" fill="#0a2536" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="150.0" y="135" fill="#93c5fd" font-size="11" text-anchor="middle" class="mono">15 commits</text>
+
+    <!-- Footer -->
+    <text x="18" y="161" fill="#60a5fa" font-size="12" class="mono">★ <tspan fill="#e2e8f0" font-weight="700">0</tspan>  <tspan fill="#94a3b8" font-size="11.5">updated 1mo ago</tspan></text>
+
+    <!-- Activity Share Ring -->
+    <g transform="translate(364, 102)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
+              stroke-dasharray="30.2 150.8" transform="rotate(-90)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">20%</text>
+    </g>
+  </g>
+
+  <text x="868" y="476" fill="#94a3b8" fill-opacity="0.5" font-size="11" text-anchor="end" class="sans">gitskins.com</text>
+</svg>
