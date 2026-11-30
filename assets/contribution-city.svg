@@ -33,7 +33,7 @@
   <text x="42" y="130" fill="#e9d5ff" fill-opacity="0.82" font-size="14" class="sans">contributions in the last year</text>
   <text x="42" y="162" fill="#c084fc" fill-opacity="0.9" font-size="13" class="sans">19 active days</text>
   <text x="42" y="182" fill="#c084fc" fill-opacity="0.9" font-size="13" class="sans">Busiest day: 15 (2026-11-03)</text>
-  <text x="42" y="202" fill="#e9d5ff" fill-opacity="0.72" font-size="12.5" class="sans">Best streak: 4d · Current: 1d</text>
+  <text x="42" y="202" fill="#e9d5ff" fill-opacity="0.72" font-size="12.5" class="sans">Best streak: 4d · Current: 0d</text>
 
   <!-- Isometric 3D City -->
   <g transform="translate(22, 16)">
@@ -400,7 +400,7 @@
     <g class="bldg" style="animation-delay:0.00s"><title>2026-11-25: 4 contributions</title><polygon points="720.60,384.35 729.00,389.20 729.00,358.20 720.60,353.35" fill="#7c3aed" stroke="#190b2e" stroke-width="0.5"/><polygon points="737.20,384.45 729.00,389.20 729.00,358.20 737.20,353.45" fill="#5b21b6" stroke="#190b2e" stroke-width="0.5"/><polygon points="728.80,348.60 737.20,353.45 729.00,358.20 720.60,353.35" fill="#a855f7" stroke="#3b176b" stroke-width="0.45"/></g>
     <polygon points="720.60,384.35 729.00,389.20 720.80,393.95 712.40,389.10" fill="#28144a" fill-opacity="0.72" stroke="#160b2b" stroke-width="0.65"/>
     <polygon points="712.40,389.10 720.80,393.95 712.60,398.70 704.20,393.85" fill="#28144a" fill-opacity="0.72" stroke="#160b2b" stroke-width="0.65"/>
-    <g class="bldg" style="animation-delay:0.18s"><title>2026-11-28: 9 contributions</title><polygon points="696.00,398.60 704.40,403.45 704.40,354.45 696.00,349.60" fill="#9333ea" stroke="#190b2e" stroke-width="0.5"/><polygon points="712.60,398.70 704.40,403.45 704.40,354.45 712.60,349.70" fill="#6d28d9" stroke="#190b2e" stroke-width="0.5"/><polygon points="704.20,344.85 712.60,349.70 704.40,354.45 696.00,349.60" fill="#c084fc" stroke="#3b176b" stroke-width="0.45"/></g>
+    <g class="bldg" style="animation-delay:0.18s"><title>2026-11-28: 9 contributions</title><polygon points="696.00,398.60 704.40,403.45 704.40,354.45 696.00,349.60" fill="#a855f7" stroke="#190b2e" stroke-width="0.5"/><polygon points="712.60,398.70 704.40,403.45 704.40,354.45 712.60,349.70" fill="#7e22ce" stroke="#190b2e" stroke-width="0.5"/><polygon points="704.20,344.85 712.60,349.70 704.40,354.45 696.00,349.60" fill="#e9d5ff" stroke="#3b176b" stroke-width="0.45"/></g>
     <polygon points="761.80,370.20 770.20,375.05 762.00,379.80 753.60,374.95" fill="#28144a" fill-opacity="0.72" stroke="#160b2b" stroke-width="0.65"/>
     <polygon points="753.60,374.95 762.00,379.80 753.80,384.55 745.40,379.70" fill="#28144a" fill-opacity="0.72" stroke="#160b2b" stroke-width="0.65"/>
     <polygon points="745.40,379.70 753.80,384.55 745.60,389.30 737.20,384.45" fill="#28144a" fill-opacity="0.72" stroke="#160b2b" stroke-width="0.65"/>

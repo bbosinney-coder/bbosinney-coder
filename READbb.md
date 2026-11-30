@@ -35,7 +35,7 @@
 | **Yearly Contributions** | **97** | Commits, PRs, issues &amp; code reviews over the last 12 months |
 | **Total Commits Authored** | **82** | Tracked across owned &amp; collaborative repositories |
 | **Active Coding Days** | **19 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **1d** |
+| **Coding Streaks** | **4d best** | Current active streak: **0d** |
 
 #### ⚡ Latest Commits Across Repositories
 
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 2** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-11-29 20:00 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-11-30 06:42 UTC</code></sub>
 
 </details>
 
@@ -150,10 +150,10 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 13h ago | Add files via upload |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 10h ago | Add files via upload |
 | [**Szammam/my-monorepo**](https://github.com/Szammam/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 4d ago | feat(frontend): implement szAmmAm design system, landing,… |
-| [**Szammam/szammam-frontend**](https://github.com/Szammam/szammam-frontend) | 🟣 Active | `TypeScript` | **16** | ★ 0 | 9d ago | Merge pull request #7 from Szammam/feat/szam-6-dockerfile |
-| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 16d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
+| [**Szammam/szammam-frontend**](https://github.com/Szammam/szammam-frontend) | 🟣 Active | `TypeScript` | **16** | ★ 0 | 10d ago | Merge pull request #7 from Szammam/feat/szam-6-dockerfile |
+| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 17d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
 | [**AndriiSynytsia/Merito_Tap**](https://github.com/AndriiSynytsia/Merito_Tap) | 🔹 Maintained | `Java` | **15** | ★ 0 | 1mo ago | Merito_Tap! is an interactive mini-game developed as part… |
 
 </details>
