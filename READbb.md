@@ -35,20 +35,20 @@
 | **Yearly Contributions** | **109** | Commits, PRs, issues &amp; code reviews over the last 12 months |
 | **Total Commits Authored** | **77** | Tracked across owned &amp; collaborative repositories |
 | **Active Coding Days** | **21 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **2d** |
+| **Coding Streaks** | **4d best** | Current active streak: **0d** |
 
 #### ⚡ Latest Commits Across Repositories
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`abff727`](https://github.com/Szammam/Peregrine-frontend/commit/abff727961795d480cc157d14d12a1dce940f93f) | [**Szammam/Peregrine-frontend**](https://github.com/Szammam/Peregrine-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 8h ago |
-| [`e2fa013`](https://github.com/Szammam/Peregrine-frontend/commit/e2fa013ce6bf39ea280766ce6fb948f0852063ec) | [**Szammam/Peregrine-frontend**](https://github.com/Szammam/Peregrine-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 8h ago |
-| [`32d55e9`](https://github.com/Szammam/Peregrine-frontend/commit/32d55e91c446029bf427ad8be242775957521875) | [**Szammam/Peregrine-frontend**](https://github.com/Szammam/Peregrine-frontend) | feat(brand): rename to Peregrine-frontend and add Peregrine logo | 9h ago |
-| [`39ec202`](https://github.com/Szammam/Peregrine-frontend/commit/39ec202109237d4e7f87af912684ef6f72e0c3a0) | [**Szammam/Peregrine-frontend**](https://github.com/Szammam/Peregrine-frontend) | feat(ui): add Select, Textarea, Alert, and Pagination components with tests | yesterday |
-| [`956be08`](https://github.com/Szammam/Peregrine-frontend/commit/956be0862b92613b7a697345cf229d7fb9c17093) | [**Szammam/Peregrine-frontend**](https://github.com/Szammam/Peregrine-frontend) | chore(frontend): remove useAppContext re-export to satisfy react-refresh lint rule | yesterday |
-| [`0a6394a`](https://github.com/bbosinney-coder/bbosinney-coder/commit/0a6394a1e33172087466ed58e401f5b6b64fa417) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 3d ago |
-| [`22dca24`](https://github.com/bbosinney-coder/bbosinney-coder/commit/22dca24faacf7468859185417689530217f7cc52) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 3d ago |
-| [`01bd89e`](https://github.com/bbosinney-coder/bbosinney-coder/commit/01bd89e66bc27083814e620bbfd3d678e208effb) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 3d ago |
+| [`abff727`](https://github.com/Bloupartners/Blou-frontend/commit/abff727961795d480cc157d14d12a1dce940f93f) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | yesterday |
+| [`e2fa013`](https://github.com/Bloupartners/Blou-frontend/commit/e2fa013ce6bf39ea280766ce6fb948f0852063ec) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | yesterday |
+| [`32d55e9`](https://github.com/Bloupartners/Blou-frontend/commit/32d55e91c446029bf427ad8be242775957521875) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(brand): rename to Peregrine-frontend and add Peregrine logo | yesterday |
+| [`39ec202`](https://github.com/Bloupartners/Blou-frontend/commit/39ec202109237d4e7f87af912684ef6f72e0c3a0) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(ui): add Select, Textarea, Alert, and Pagination components with tests | 2d ago |
+| [`956be08`](https://github.com/Bloupartners/Blou-frontend/commit/956be0862b92613b7a697345cf229d7fb9c17093) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | chore(frontend): remove useAppContext re-export to satisfy react-refresh lint rule | 2d ago |
+| [`0a6394a`](https://github.com/bbosinney-coder/bbosinney-coder/commit/0a6394a1e33172087466ed58e401f5b6b64fa417) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 4d ago |
+| [`22dca24`](https://github.com/bbosinney-coder/bbosinney-coder/commit/22dca24faacf7468859185417689530217f7cc52) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 4d ago |
+| [`01bd89e`](https://github.com/bbosinney-coder/bbosinney-coder/commit/01bd89e66bc27083814e620bbfd3d678e208effb) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 4d ago |
 
 </details>
 
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-02 01:28 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-03 06:28 UTC</code></sub>
 
 </details>
 
@@ -117,13 +117,13 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Szammam/Peregrine-frontend" title="Open Szammam/Peregrine-frontend on GitHub">
-        <img src="./assets/project-1.svg" alt="Szammam/Peregrine-frontend" width="100%" />
+      <a href="https://github.com/Bloupartners/Blou-frontend" title="Open Bloupartners/Blou-frontend on GitHub">
+        <img src="./assets/project-1.svg" alt="Bloupartners/Blou-frontend" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Szammam/my-monorepo" title="Open Szammam/my-monorepo on GitHub">
-        <img src="./assets/project-2.svg" alt="Szammam/my-monorepo" width="100%" />
+      <a href="https://github.com/Bloupartners/my-monorepo" title="Open Bloupartners/my-monorepo on GitHub">
+        <img src="./assets/project-2.svg" alt="Bloupartners/my-monorepo" width="100%" />
       </a>
     </td>
   </tr>
@@ -150,10 +150,10 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**Szammam/Peregrine-frontend**](https://github.com/Szammam/Peregrine-frontend) | 🟣 Active | `TypeScript` | **11** | ★ 0 | 8h ago | Rebrand to Peregrine and update landing, auth, and footer… |
 | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | yesterday | Add files via upload |
-| [**Szammam/my-monorepo**](https://github.com/Szammam/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | yesterday | feat(frontend): implement szAmmAm design system, landing,… |
-| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 19d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
+| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **11** | ★ 0 | yesterday | Rebrand to Peregrine and update landing, auth, and footer… |
+| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 2d ago | feat(frontend): implement szAmmAm design system, landing,… |
+| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 20d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
 | [**AndriiSynytsia/Merito_Tap**](https://github.com/AndriiSynytsia/Merito_Tap) | 🔹 Maintained | `Java` | **15** | ★ 0 | 1mo ago | Merito_Tap! is an interactive mini-game developed as part… |
 
 </details>
