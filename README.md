@@ -32,23 +32,23 @@
 
 | Metric | Live Value | Details |
 | :--- | :--- | :--- |
-| **Yearly Contributions** | **109** | Commits, PRs, issues &amp; code reviews over the last 12 months |
-| **Total Commits Authored** | **77** | Tracked across owned &amp; collaborative repositories |
-| **Active Coding Days** | **21 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **0d** |
+| **Yearly Contributions** | **111** | Commits, PRs, issues &amp; code reviews over the last 12 months |
+| **Total Commits Authored** | **79** | Tracked across owned &amp; collaborative repositories |
+| **Active Coding Days** | **22 days** | Peak day: **15 contributions** on `2026-11-03` |
+| **Coding Streaks** | **4d best** | Current active streak: **1d** |
 
 #### ⚡ Latest Commits Across Repositories
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`abff727`](https://github.com/Bloupartners/Blou-frontend/commit/abff727961795d480cc157d14d12a1dce940f93f) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 2d ago |
-| [`e2fa013`](https://github.com/Bloupartners/Blou-frontend/commit/e2fa013ce6bf39ea280766ce6fb948f0852063ec) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 2d ago |
-| [`32d55e9`](https://github.com/Bloupartners/Blou-frontend/commit/32d55e91c446029bf427ad8be242775957521875) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(brand): rename to Peregrine-frontend and add Peregrine logo | 2d ago |
-| [`39ec202`](https://github.com/Bloupartners/Blou-frontend/commit/39ec202109237d4e7f87af912684ef6f72e0c3a0) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(ui): add Select, Textarea, Alert, and Pagination components with tests | 3d ago |
-| [`956be08`](https://github.com/Bloupartners/Blou-frontend/commit/956be0862b92613b7a697345cf229d7fb9c17093) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | chore(frontend): remove useAppContext re-export to satisfy react-refresh lint rule | 3d ago |
-| [`0a6394a`](https://github.com/bbosinney-coder/bbosinney-coder/commit/0a6394a1e33172087466ed58e401f5b6b64fa417) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 5d ago |
-| [`22dca24`](https://github.com/bbosinney-coder/bbosinney-coder/commit/22dca24faacf7468859185417689530217f7cc52) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 5d ago |
-| [`01bd89e`](https://github.com/bbosinney-coder/bbosinney-coder/commit/01bd89e66bc27083814e620bbfd3d678e208effb) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 5d ago |
+| [`784d40c`](https://github.com/Bloupartners/Blou-frontend/commit/784d40c56ea9e3565664313b57b098318cfe2f9a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | BIg Ui changes | 8h ago |
+| [`24faaed`](https://github.com/Bloupartners/Blou-frontend/commit/24faaed62af2dc69d1a57d15f7252979ad92d54d) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Few noticable changes | 9h ago |
+| [`abff727`](https://github.com/Bloupartners/Blou-frontend/commit/abff727961795d480cc157d14d12a1dce940f93f) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 3d ago |
+| [`e2fa013`](https://github.com/Bloupartners/Blou-frontend/commit/e2fa013ce6bf39ea280766ce6fb948f0852063ec) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 3d ago |
+| [`32d55e9`](https://github.com/Bloupartners/Blou-frontend/commit/32d55e91c446029bf427ad8be242775957521875) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(brand): rename to Peregrine-frontend and add Peregrine logo | 3d ago |
+| [`39ec202`](https://github.com/Bloupartners/Blou-frontend/commit/39ec202109237d4e7f87af912684ef6f72e0c3a0) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(ui): add Select, Textarea, Alert, and Pagination components with tests | 4d ago |
+| [`956be08`](https://github.com/Bloupartners/Blou-frontend/commit/956be0862b92613b7a697345cf229d7fb9c17093) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | chore(frontend): remove useAppContext re-export to satisfy react-refresh lint rule | 4d ago |
+| [`0a6394a`](https://github.com/bbosinney-coder/bbosinney-coder/commit/0a6394a1e33172087466ed58e401f5b6b64fa417) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 6d ago |
 
 </details>
 
@@ -68,12 +68,12 @@
 | Category | Count | Live Breakdown |
 | :--- | :---: | :--- |
 | **Repositories Worked On** | **5** | **1** owned public repos + **4** collaborative/org repos |
-| **Commits Done** | **77** | Live commit count authored by `@bbosinney-coder` |
+| **Commits Done** | **79** | Live commit count authored by `@bbosinney-coder` |
 | **New Projects Started (2026)** | **5** | Repositories initialized &amp; built in 2026 |
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-04 07:35 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-04 20:26 UTC</code></sub>
 
 </details>
 
@@ -93,8 +93,8 @@
 | Rank | Technology | Used Across | Share / Role |
 | :---: | :--- | :---: | :--- |
 | **#1** | **TypeScript** | 3 repos | 15% of repo code |
-| **#2** | **HTML5** | 3 repos | 78% of repo code |
-| **#3** | **CSS3** | 3 repos | 5% of repo code |
+| **#2** | **HTML5** | 3 repos | 77% of repo code |
+| **#3** | **CSS3** | 3 repos | 6% of repo code |
 | **#4** | **JavaScript** | 3 repos | 1% of repo code |
 | **#5** | **Git** | 5 repos | Core version control & CI/CD workflow |
 | **#6** | **GitHub** | 5 repos | Core version control & CI/CD workflow |
@@ -150,10 +150,10 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | yesterday | Add files via upload |
-| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **11** | ★ 0 | 2d ago | Rebrand to Peregrine and update landing, auth, and footer… |
-| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 3d ago | feat(frontend): implement szAmmAm design system, landing,… |
-| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 21d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
+| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **13** | ★ 0 | 8h ago | BIg Ui changes |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 12h ago | Add files via upload |
+| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 4d ago | feat(frontend): implement szAmmAm design system, landing,… |
+| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 22d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
 | [**AndriiSynytsia/Merito_Tap**](https://github.com/AndriiSynytsia/Merito_Tap) | 🔹 Maintained | `Java` | **15** | ★ 0 | 1mo ago | Merito_Tap! is an interactive mini-game developed as part… |
 
 </details>
