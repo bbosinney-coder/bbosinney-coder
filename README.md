@@ -41,14 +41,14 @@
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`abff727`](https://github.com/Bloupartners/Blou-frontend/commit/abff727961795d480cc157d14d12a1dce940f93f) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | yesterday |
-| [`e2fa013`](https://github.com/Bloupartners/Blou-frontend/commit/e2fa013ce6bf39ea280766ce6fb948f0852063ec) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | yesterday |
-| [`32d55e9`](https://github.com/Bloupartners/Blou-frontend/commit/32d55e91c446029bf427ad8be242775957521875) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(brand): rename to Peregrine-frontend and add Peregrine logo | yesterday |
-| [`39ec202`](https://github.com/Bloupartners/Blou-frontend/commit/39ec202109237d4e7f87af912684ef6f72e0c3a0) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(ui): add Select, Textarea, Alert, and Pagination components with tests | 2d ago |
-| [`956be08`](https://github.com/Bloupartners/Blou-frontend/commit/956be0862b92613b7a697345cf229d7fb9c17093) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | chore(frontend): remove useAppContext re-export to satisfy react-refresh lint rule | 2d ago |
-| [`0a6394a`](https://github.com/bbosinney-coder/bbosinney-coder/commit/0a6394a1e33172087466ed58e401f5b6b64fa417) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 4d ago |
-| [`22dca24`](https://github.com/bbosinney-coder/bbosinney-coder/commit/22dca24faacf7468859185417689530217f7cc52) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 4d ago |
-| [`01bd89e`](https://github.com/bbosinney-coder/bbosinney-coder/commit/01bd89e66bc27083814e620bbfd3d678e208effb) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 4d ago |
+| [`abff727`](https://github.com/Bloupartners/Blou-frontend/commit/abff727961795d480cc157d14d12a1dce940f93f) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 2d ago |
+| [`e2fa013`](https://github.com/Bloupartners/Blou-frontend/commit/e2fa013ce6bf39ea280766ce6fb948f0852063ec) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 2d ago |
+| [`32d55e9`](https://github.com/Bloupartners/Blou-frontend/commit/32d55e91c446029bf427ad8be242775957521875) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(brand): rename to Peregrine-frontend and add Peregrine logo | 2d ago |
+| [`39ec202`](https://github.com/Bloupartners/Blou-frontend/commit/39ec202109237d4e7f87af912684ef6f72e0c3a0) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | feat(ui): add Select, Textarea, Alert, and Pagination components with tests | 3d ago |
+| [`956be08`](https://github.com/Bloupartners/Blou-frontend/commit/956be0862b92613b7a697345cf229d7fb9c17093) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | chore(frontend): remove useAppContext re-export to satisfy react-refresh lint rule | 3d ago |
+| [`0a6394a`](https://github.com/bbosinney-coder/bbosinney-coder/commit/0a6394a1e33172087466ed58e401f5b6b64fa417) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 5d ago |
+| [`22dca24`](https://github.com/bbosinney-coder/bbosinney-coder/commit/22dca24faacf7468859185417689530217f7cc52) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 5d ago |
+| [`01bd89e`](https://github.com/bbosinney-coder/bbosinney-coder/commit/01bd89e66bc27083814e620bbfd3d678e208effb) | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | Add files via upload | 5d ago |
 
 </details>
 
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-03 06:28 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-04 07:35 UTC</code></sub>
 
 </details>
 
@@ -151,9 +151,9 @@
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
 | [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | yesterday | Add files via upload |
-| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **11** | ★ 0 | yesterday | Rebrand to Peregrine and update landing, auth, and footer… |
-| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 2d ago | feat(frontend): implement szAmmAm design system, landing,… |
-| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 20d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
+| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **11** | ★ 0 | 2d ago | Rebrand to Peregrine and update landing, auth, and footer… |
+| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 3d ago | feat(frontend): implement szAmmAm design system, landing,… |
+| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 21d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
 | [**AndriiSynytsia/Merito_Tap**](https://github.com/AndriiSynytsia/Merito_Tap) | 🔹 Maintained | `Java` | **15** | ★ 0 | 1mo ago | Merito_Tap! is an interactive mini-game developed as part… |
 
 </details>
