@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 484" width="900" height="484" role="img" aria-label="Projects List - 4 active projects">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 484" width="900" height="484" role="img" aria-label="Projects List - 5 active projects">
   <defs>
     <linearGradient id="landBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#2b1055"/>
@@ -35,14 +35,44 @@
   <!-- Top Terminal Bar -->
   <text x="32" y="42" fill="#c084fc" font-size="13.5" font-weight="700" letter-spacing="1.6" class="mono">PROJECTS.LIST</text>
   <text x="190" y="42" fill="#e9d5ff" fill-opacity="0.68" font-size="12.5" class="mono">./projects.sh --active --live</text>
-  <text x="866" y="42" fill="#c084fc" fill-opacity="0.88" font-size="12.5" text-anchor="end" class="mono">4 active projects</text>
+  <text x="866" y="42" fill="#c084fc" fill-opacity="0.88" font-size="12.5" text-anchor="end" class="mono">5 active projects</text>
   <line x1="30" y1="56" x2="870" y2="56" stroke="#a855f7" stroke-opacity="0.3" stroke-width="1"/>
 
-  <!-- Project Card 1: Bloupartners/Blou-frontend -->
+  <!-- Project Card 1: bbosinney-coder/iosevka-custom-build-demo -->
   <g transform="translate(30, 80)">
     <rect x="0" y="0" width="412" height="178" rx="12" fill="#110824" fill-opacity="0.93" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="16" y="24" fill="#c084fc" font-size="12" class="mono">• Bloupartners/Blou-frontend</text>
+    <text x="16" y="24" fill="#c084fc" font-size="12" class="mono">• iosevka-custom-build-demo</text>
     <circle cx="394" cy="20" r="4" fill="#c084fc" class="dot"/>
+    <line x1="1" y1="36" x2="411" y2="36" stroke="#a855f7" stroke-opacity="0.24" stroke-width="1"/>
+
+    <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">iosevka-custom-build-de… <tspan fill="#c084fc" class="cursor">_</tspan></text>
+    <text x="18" y="90" fill="#e9d5ff" fill-opacity="0.82" font-size="12" class="mono">A demo repository of Iosevka custom</text>
+    <text x="18" y="107" fill="#e9d5ff" fill-opacity="0.76" font-size="12" class="mono">building and Github Actions workflow</text>
+
+    <!-- Tag pills -->
+    <rect x="18" y="120" width="106" height="22" rx="11" fill="#27134a" stroke="#c084fc" stroke-opacity="0.44" stroke-width="1"/>
+    <text x="71.0" y="135" fill="#e9d5ff" font-size="11" text-anchor="middle" class="mono">JavaScript</text>
+
+    <rect x="132" y="120" width="96" height="22" rx="11" fill="#1d123d" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="180.0" y="135" fill="#c4b5fd" font-size="11" text-anchor="middle" class="mono">1 commits</text>
+
+    <!-- Footer -->
+    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">0</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated 15h ago</tspan></text>
+
+    <!-- Activity Share Ring -->
+    <g transform="translate(364, 102)">
+      <circle cx="0" cy="0" r="24" fill="none" stroke="#23163d" stroke-width="6.5"/>
+      <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
+              stroke-dasharray="150.8 150.8" transform="rotate(-90)"/>
+      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">100%</text>
+    </g>
+  </g>
+
+  <!-- Project Card 2: Bloupartners/Blou-frontend -->
+  <g transform="translate(458, 80)">
+    <rect x="0" y="0" width="412" height="178" rx="12" fill="#110824" fill-opacity="0.93" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
+    <text x="16" y="24" fill="#c084fc" font-size="12" class="mono">• Bloupartners/Blou-frontend</text>
+    <circle cx="394" cy="20" r="4" fill="#e879f9" class="dot"/>
     <line x1="1" y1="36" x2="411" y2="36" stroke="#a855f7" stroke-opacity="0.24" stroke-width="1"/>
 
     <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">Blou-frontend <tspan fill="#c084fc" class="cursor">_</tspan></text>
@@ -57,7 +87,7 @@
     <text x="180.0" y="135" fill="#c4b5fd" font-size="11" text-anchor="middle" class="mono">18 commits</text>
 
     <!-- Footer -->
-    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">0</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated yesterday</tspan></text>
+    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">0</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated 2d ago</tspan></text>
 
     <!-- Activity Share Ring -->
     <g transform="translate(364, 102)">
@@ -68,11 +98,11 @@
     </g>
   </g>
 
-  <!-- Project Card 2: Bloupartners/my-monorepo -->
-  <g transform="translate(458, 80)">
+  <!-- Project Card 3: Bloupartners/my-monorepo -->
+  <g transform="translate(30, 278)">
     <rect x="0" y="0" width="412" height="178" rx="12" fill="#110824" fill-opacity="0.93" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
     <text x="16" y="24" fill="#c084fc" font-size="12" class="mono">• Bloupartners/my-monorepo</text>
-    <circle cx="394" cy="20" r="4" fill="#e879f9" class="dot"/>
+    <circle cx="394" cy="20" r="4" fill="#818cf8" class="dot"/>
     <line x1="1" y1="36" x2="411" y2="36" stroke="#a855f7" stroke-opacity="0.24" stroke-width="1"/>
 
     <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">my-monorepo <tspan fill="#c084fc" class="cursor">_</tspan></text>
@@ -87,7 +117,7 @@
     <text x="180.0" y="135" fill="#c4b5fd" font-size="11" text-anchor="middle" class="mono">6 commits</text>
 
     <!-- Footer -->
-    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">0</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated 9d ago</tspan></text>
+    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">0</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated 10d ago</tspan></text>
 
     <!-- Activity Share Ring -->
     <g transform="translate(364, 102)">
@@ -98,8 +128,8 @@
     </g>
   </g>
 
-  <!-- Project Card 3: AndriiSynytsia/MI-Wardrobe -->
-  <g transform="translate(30, 278)">
+  <!-- Project Card 4: AndriiSynytsia/MI-Wardrobe -->
+  <g transform="translate(458, 278)">
     <rect x="0" y="0" width="412" height="178" rx="12" fill="#110824" fill-opacity="0.93" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
     <text x="16" y="24" fill="#c084fc" font-size="12" class="mono">• AndriiSynytsia/MI-Wardrobe</text>
     <circle cx="394" cy="20" r="4" fill="#818cf8" class="dot"/>
@@ -117,7 +147,7 @@
     <text x="150.0" y="135" fill="#c4b5fd" font-size="11" text-anchor="middle" class="mono">37 commits</text>
 
     <!-- Footer -->
-    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">0</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated 27d ago</tspan></text>
+    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">0</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated 28d ago</tspan></text>
 
     <!-- Activity Share Ring -->
     <g transform="translate(364, 102)">
@@ -125,36 +155,6 @@
       <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
               stroke-dasharray="66.4 150.8" transform="rotate(-90)"/>
       <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">44%</text>
-    </g>
-  </g>
-
-  <!-- Project Card 4: AndriiSynytsia/Merito_Tap -->
-  <g transform="translate(458, 278)">
-    <rect x="0" y="0" width="412" height="178" rx="12" fill="#110824" fill-opacity="0.93" stroke="#a855f7" stroke-opacity="0.38" stroke-width="1"/>
-    <text x="16" y="24" fill="#c084fc" font-size="12" class="mono">• AndriiSynytsia/Merito_Tap</text>
-    <circle cx="394" cy="20" r="4" fill="#818cf8" class="dot"/>
-    <line x1="1" y1="36" x2="411" y2="36" stroke="#a855f7" stroke-opacity="0.24" stroke-width="1"/>
-
-    <text x="18" y="66" fill="#ffffff" font-size="18" font-weight="700" class="mono">Merito_Tap <tspan fill="#c084fc" class="cursor">_</tspan></text>
-    <text x="18" y="90" fill="#e9d5ff" fill-opacity="0.82" font-size="12" class="mono">Merito_Tap! is an interactive</text>
-    <text x="18" y="107" fill="#e9d5ff" fill-opacity="0.76" font-size="12" class="mono">mini-game developed as part of a prog…</text>
-
-    <!-- Tag pills -->
-    <rect x="18" y="120" width="76" height="22" rx="11" fill="#27134a" stroke="#c084fc" stroke-opacity="0.44" stroke-width="1"/>
-    <text x="56.0" y="135" fill="#e9d5ff" font-size="11" text-anchor="middle" class="mono">Java</text>
-
-    <rect x="102" y="120" width="96" height="22" rx="11" fill="#1d123d" stroke="#818cf8" stroke-opacity="0.4" stroke-width="1"/>
-    <text x="150.0" y="135" fill="#c4b5fd" font-size="11" text-anchor="middle" class="mono">15 commits</text>
-
-    <!-- Footer -->
-    <text x="18" y="161" fill="#c084fc" font-size="12" class="mono">★ <tspan fill="#f3e8ff" font-weight="700">0</tspan>  <tspan fill="#a78bfa" fill-opacity="0.78" font-size="11.5">updated 1mo ago</tspan></text>
-
-    <!-- Activity Share Ring -->
-    <g transform="translate(364, 102)">
-      <circle cx="0" cy="0" r="24" fill="none" stroke="#23163d" stroke-width="6.5"/>
-      <circle cx="0" cy="0" r="24" fill="none" stroke="url(#ringGrad)" stroke-width="6.5" stroke-linecap="round"
-              stroke-dasharray="27.1 150.8" transform="rotate(-90)"/>
-      <text x="0" y="4" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle" class="mono">18%</text>
     </g>
   </g>
 </svg>

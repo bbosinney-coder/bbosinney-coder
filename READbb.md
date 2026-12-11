@@ -32,23 +32,23 @@
 
 | Metric | Live Value | Details |
 | :--- | :--- | :--- |
-| **Yearly Contributions** | **116** | Commits, PRs, issues &amp; code reviews over the last 12 months |
+| **Yearly Contributions** | **117** | Commits, PRs, issues &amp; code reviews over the last 12 months |
 | **Total Commits Authored** | **84** | Tracked across owned &amp; collaborative repositories |
-| **Active Coding Days** | **24 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **0d** |
+| **Active Coding Days** | **25 days** | Peak day: **15 contributions** on `2026-11-03` |
+| **Coding Streaks** | **4d best** | Current active streak: **1d** |
 
 #### ⚡ Latest Commits Across Repositories
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`d3ba9e5`](https://github.com/Bloupartners/Blou-frontend/commit/d3ba9e55cf3776224fa7e54c89f79c83d621aea2) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Tiny UI changes | yesterday |
-| [`02dc6e0`](https://github.com/Bloupartners/Blou-frontend/commit/02dc6e008f499bdd808e7fc0e742ceae0fc65844) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Visual changes | 4d ago |
-| [`69d1526`](https://github.com/Bloupartners/Blou-frontend/commit/69d1526c46db19e88a50526fe283ddb8b0272d5a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Another batch of updates to the icons | 5d ago |
-| [`a8beea0`](https://github.com/Bloupartners/Blou-frontend/commit/a8beea0cf875bfbb0b5f0cdef3e6f3bb418d385b) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini logo update | 5d ago |
-| [`9fc78b9`](https://github.com/Bloupartners/Blou-frontend/commit/9fc78b94e540e5aceda11d6b46394bd566be3d45) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | MOdernizacja strony i podział na mikrofrontendy. Zmiana struktury projektu, aby umożliwić rozwój niezależnych modułów dla różnych części aplikacji (landing, driver, partners, webapp). | 5d ago |
+| [`d3ba9e5`](https://github.com/Bloupartners/Blou-frontend/commit/d3ba9e55cf3776224fa7e54c89f79c83d621aea2) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Tiny UI changes | 2d ago |
+| [`02dc6e0`](https://github.com/Bloupartners/Blou-frontend/commit/02dc6e008f499bdd808e7fc0e742ceae0fc65844) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Visual changes | 5d ago |
+| [`69d1526`](https://github.com/Bloupartners/Blou-frontend/commit/69d1526c46db19e88a50526fe283ddb8b0272d5a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Another batch of updates to the icons | 6d ago |
+| [`a8beea0`](https://github.com/Bloupartners/Blou-frontend/commit/a8beea0cf875bfbb0b5f0cdef3e6f3bb418d385b) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini logo update | 6d ago |
+| [`9fc78b9`](https://github.com/Bloupartners/Blou-frontend/commit/9fc78b94e540e5aceda11d6b46394bd566be3d45) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | MOdernizacja strony i podział na mikrofrontendy. Zmiana struktury projektu, aby umożliwić rozwój niezależnych modułów dla różnych części aplikacji (landing, driver, partners, webapp). | 6d ago |
 | [`784d40c`](https://github.com/Bloupartners/Blou-frontend/commit/784d40c56ea9e3565664313b57b098318cfe2f9a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | BIg Ui changes | 6d ago |
 | [`24faaed`](https://github.com/Bloupartners/Blou-frontend/commit/24faaed62af2dc69d1a57d15f7252979ad92d54d) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Few noticable changes | 6d ago |
-| [`abff727`](https://github.com/Bloupartners/Blou-frontend/commit/abff727961795d480cc157d14d12a1dce940f93f) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 8d ago |
+| [`abff727`](https://github.com/Bloupartners/Blou-frontend/commit/abff727961795d480cc157d14d12a1dce940f93f) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Rebrand to Peregrine and update landing, auth, and footer styling | 9d ago |
 
 </details>
 
@@ -67,21 +67,21 @@
 
 | Category | Count | Live Breakdown |
 | :--- | :---: | :--- |
-| **Repositories Worked On** | **5** | **1** owned public repos + **4** collaborative/org repos |
+| **Repositories Worked On** | **6** | **2** owned public repos + **4** collaborative/org repos |
 | **Commits Done** | **84** | Live commit count authored by `@bbosinney-coder` |
-| **New Projects Started (2026)** | **5** | Repositories initialized &amp; built in 2026 |
+| **New Projects Started (2026)** | **6** | Repositories initialized &amp; built in 2026 |
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-10 13:25 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-11 08:57 UTC</code></sub>
 
 </details>
 
 ## ⚔️ Tech Arsenal
 
 <p align="center">
-  <a href="https://github.com/bbosinney-coder?tab=repositories" title="Top 6 Most Used Technologies: TypeScript, HTML5, CSS3, JavaScript, Git, GitHub">
-    <img src="./assets/tech-arsenal.svg" alt="Tech Arsenal: TypeScript, HTML5, CSS3, JavaScript, Git, GitHub" height="52" />
+  <a href="https://github.com/bbosinney-coder?tab=repositories" title="Top 6 Most Used Technologies: JavaScript, TypeScript, HTML5, CSS3, Git, GitHub">
+    <img src="./assets/tech-arsenal.svg" alt="Tech Arsenal: JavaScript, TypeScript, HTML5, CSS3, Git, GitHub" height="52" />
   </a>
 </p>
 
@@ -92,12 +92,12 @@
 
 | Rank | Technology | Used Across | Share / Role |
 | :---: | :--- | :---: | :--- |
-| **#1** | **TypeScript** | 3 repos | 27% of repo code |
-| **#2** | **HTML5** | 3 repos | 59% of repo code |
-| **#3** | **CSS3** | 3 repos | 13% of repo code |
-| **#4** | **JavaScript** | 3 repos | 1% of repo code |
-| **#5** | **Git** | 5 repos | Core version control & CI/CD workflow |
-| **#6** | **GitHub** | 5 repos | Core version control & CI/CD workflow |
+| **#1** | **JavaScript** | 4 repos | 1% of repo code |
+| **#2** | **TypeScript** | 3 repos | 27% of repo code |
+| **#3** | **HTML5** | 3 repos | 59% of repo code |
+| **#4** | **CSS3** | 3 repos | 13% of repo code |
+| **#5** | **Git** | 6 repos | Core version control & CI/CD workflow |
+| **#6** | **GitHub** | 6 repos | Core version control & CI/CD workflow |
 
 </details>
 
@@ -117,25 +117,25 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Bloupartners/Blou-frontend" title="Open Bloupartners/Blou-frontend on GitHub">
-        <img src="./assets/project-1.svg" alt="Bloupartners/Blou-frontend" width="100%" />
+      <a href="https://github.com/bbosinney-coder/iosevka-custom-build-demo" title="Open bbosinney-coder/iosevka-custom-build-demo on GitHub">
+        <img src="./assets/project-1.svg" alt="bbosinney-coder/iosevka-custom-build-demo" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Bloupartners/my-monorepo" title="Open Bloupartners/my-monorepo on GitHub">
-        <img src="./assets/project-2.svg" alt="Bloupartners/my-monorepo" width="100%" />
+      <a href="https://github.com/Bloupartners/Blou-frontend" title="Open Bloupartners/Blou-frontend on GitHub">
+        <img src="./assets/project-2.svg" alt="Bloupartners/Blou-frontend" width="100%" />
       </a>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/AndriiSynytsia/MI-Wardrobe" title="Open AndriiSynytsia/MI-Wardrobe on GitHub">
-        <img src="./assets/project-3.svg" alt="AndriiSynytsia/MI-Wardrobe" width="100%" />
+      <a href="https://github.com/Bloupartners/my-monorepo" title="Open Bloupartners/my-monorepo on GitHub">
+        <img src="./assets/project-3.svg" alt="Bloupartners/my-monorepo" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/AndriiSynytsia/Merito_Tap" title="Open AndriiSynytsia/Merito_Tap on GitHub">
-        <img src="./assets/project-4.svg" alt="AndriiSynytsia/Merito_Tap" width="100%" />
+      <a href="https://github.com/AndriiSynytsia/MI-Wardrobe" title="Open AndriiSynytsia/MI-Wardrobe on GitHub">
+        <img src="./assets/project-4.svg" alt="AndriiSynytsia/MI-Wardrobe" width="100%" />
       </a>
     </td>
   </tr>
@@ -144,16 +144,17 @@
 </details>
 
 <details>
-<summary><b>🗂️ All 5 Repositories &amp; Current Work Status (Click to expand)</b></summary>
+<summary><b>🗂️ All 6 Repositories &amp; Current Work Status (Click to expand)</b></summary>
 
 <br />
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 17h ago | Add files via upload |
-| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **18** | ★ 0 | yesterday | Tiny UI changes |
-| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 9d ago | feat(frontend): implement szAmmAm design system, landing,… |
-| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 27d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
+| [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 15h ago | A demo repository of Iosevka custom building and Github A… |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 19h ago | Add files via upload |
+| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **18** | ★ 0 | 2d ago | Tiny UI changes |
+| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 10d ago | feat(frontend): implement szAmmAm design system, landing,… |
+| [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🟣 Active | `HTML` | **37** | ★ 0 | 28d ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
 | [**AndriiSynytsia/Merito_Tap**](https://github.com/AndriiSynytsia/Merito_Tap) | 🔹 Maintained | `Java` | **15** | ★ 0 | 1mo ago | Merito_Tap! is an interactive mini-game developed as part… |
 
 </details>
