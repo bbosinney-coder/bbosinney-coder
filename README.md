@@ -35,20 +35,20 @@
 | **Yearly Contributions** | **117** | Commits, PRs, issues &amp; code reviews over the last 12 months |
 | **Total Commits Authored** | **85** | Tracked across owned &amp; collaborative repositories |
 | **Active Coding Days** | **25 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **1d** |
+| **Coding Streaks** | **4d best** | Current active streak: **0d** |
 
 #### ⚡ Latest Commits Across Repositories
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`5b854c1`](https://github.com/Bloupartners/Blou-frontend/commit/5b854c188b4e2ea960214e7ceb3c45eff5af69e5) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | 12h ago |
-| [`d3ba9e5`](https://github.com/Bloupartners/Blou-frontend/commit/d3ba9e55cf3776224fa7e54c89f79c83d621aea2) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Tiny UI changes | 5d ago |
-| [`02dc6e0`](https://github.com/Bloupartners/Blou-frontend/commit/02dc6e008f499bdd808e7fc0e742ceae0fc65844) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Visual changes | 8d ago |
-| [`69d1526`](https://github.com/Bloupartners/Blou-frontend/commit/69d1526c46db19e88a50526fe283ddb8b0272d5a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Another batch of updates to the icons | 9d ago |
-| [`a8beea0`](https://github.com/Bloupartners/Blou-frontend/commit/a8beea0cf875bfbb0b5f0cdef3e6f3bb418d385b) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini logo update | 9d ago |
-| [`9fc78b9`](https://github.com/Bloupartners/Blou-frontend/commit/9fc78b94e540e5aceda11d6b46394bd566be3d45) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | MOdernizacja strony i podział na mikrofrontendy. Zmiana struktury projektu, aby umożliwić rozwój niezależnych modułów dla różnych części aplikacji (landing, driver, partners, webapp). | 9d ago |
-| [`784d40c`](https://github.com/Bloupartners/Blou-frontend/commit/784d40c56ea9e3565664313b57b098318cfe2f9a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | BIg Ui changes | 9d ago |
-| [`24faaed`](https://github.com/Bloupartners/Blou-frontend/commit/24faaed62af2dc69d1a57d15f7252979ad92d54d) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Few noticable changes | 9d ago |
+| [`5b854c1`](https://github.com/Bloupartners/Blou-frontend/commit/5b854c188b4e2ea960214e7ceb3c45eff5af69e5) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | yesterday |
+| [`d3ba9e5`](https://github.com/Bloupartners/Blou-frontend/commit/d3ba9e55cf3776224fa7e54c89f79c83d621aea2) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Tiny UI changes | 6d ago |
+| [`02dc6e0`](https://github.com/Bloupartners/Blou-frontend/commit/02dc6e008f499bdd808e7fc0e742ceae0fc65844) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Visual changes | 9d ago |
+| [`69d1526`](https://github.com/Bloupartners/Blou-frontend/commit/69d1526c46db19e88a50526fe283ddb8b0272d5a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Another batch of updates to the icons | 10d ago |
+| [`a8beea0`](https://github.com/Bloupartners/Blou-frontend/commit/a8beea0cf875bfbb0b5f0cdef3e6f3bb418d385b) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini logo update | 10d ago |
+| [`9fc78b9`](https://github.com/Bloupartners/Blou-frontend/commit/9fc78b94e540e5aceda11d6b46394bd566be3d45) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | MOdernizacja strony i podział na mikrofrontendy. Zmiana struktury projektu, aby umożliwić rozwój niezależnych modułów dla różnych części aplikacji (landing, driver, partners, webapp). | 10d ago |
+| [`784d40c`](https://github.com/Bloupartners/Blou-frontend/commit/784d40c56ea9e3565664313b57b098318cfe2f9a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | BIg Ui changes | 10d ago |
+| [`24faaed`](https://github.com/Bloupartners/Blou-frontend/commit/24faaed62af2dc69d1a57d15f7252979ad92d54d) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Few noticable changes | 10d ago |
 
 </details>
 
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-14 07:26 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-15 09:38 UTC</code></sub>
 
 </details>
 
@@ -150,10 +150,10 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **19** | ★ 0 | 12h ago | Mini changes |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 19h ago | Add files via upload |
-| [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 3d ago | A demo repository of Iosevka custom building and Github A… |
-| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 13d ago | feat(frontend): implement szAmmAm design system, landing,… |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | yesterday | Add files via upload |
+| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **19** | ★ 0 | yesterday | Mini changes |
+| [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 4d ago | A demo repository of Iosevka custom building and Github A… |
+| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 14d ago | feat(frontend): implement szAmmAm design system, landing,… |
 | [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🔹 Maintained | `HTML` | **37** | ★ 0 | 1mo ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
 | [**AndriiSynytsia/Merito_Tap**](https://github.com/AndriiSynytsia/Merito_Tap) | 🔹 Maintained | `Java` | **15** | ★ 0 | 1mo ago | Merito_Tap! is an interactive mini-game developed as part… |
 

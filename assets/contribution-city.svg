@@ -33,7 +33,7 @@
   <text x="42" y="130" fill="#e9d5ff" fill-opacity="0.82" font-size="14" class="sans">contributions in the last year</text>
   <text x="42" y="162" fill="#c084fc" fill-opacity="0.9" font-size="13" class="sans">25 active days</text>
   <text x="42" y="182" fill="#c084fc" fill-opacity="0.9" font-size="13" class="sans">Busiest day: 15 (2026-11-03)</text>
-  <text x="42" y="202" fill="#e9d5ff" fill-opacity="0.72" font-size="12.5" class="sans">Best streak: 4d · Current: 1d</text>
+  <text x="42" y="202" fill="#e9d5ff" fill-opacity="0.72" font-size="12.5" class="sans">Best streak: 4d · Current: 0d</text>
 
   <!-- Isometric 3D City -->
   <g transform="translate(22, 16)">
