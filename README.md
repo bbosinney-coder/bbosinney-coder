@@ -35,7 +35,7 @@
 | **Yearly Contributions** | **118** | Commits, PRs, issues &amp; code reviews over the last 12 months |
 | **Total Commits Authored** | **86** | Tracked across owned &amp; collaborative repositories |
 | **Active Coding Days** | **26 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **1d** |
+| **Coding Streaks** | **4d best** | Current active streak: **0d** |
 
 #### ⚡ Latest Commits Across Repositories
 
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-16 23:48 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-17 04:55 UTC</code></sub>
 
 </details>
 
@@ -150,7 +150,7 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 7h ago | Add files via upload |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 5h ago | Add files via upload |
 | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **20** | ★ 0 | yesterday | Favicons updated to Blou icon set for all apps (admin, dr… |
 | [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 6d ago | A demo repository of Iosevka custom building and Github A… |
 | [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 16d ago | feat(frontend): implement szAmmAm design system, landing,… |
