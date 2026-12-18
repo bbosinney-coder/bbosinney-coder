@@ -32,23 +32,23 @@
 
 | Metric | Live Value | Details |
 | :--- | :--- | :--- |
-| **Yearly Contributions** | **118** | Commits, PRs, issues &amp; code reviews over the last 12 months |
-| **Total Commits Authored** | **86** | Tracked across owned &amp; collaborative repositories |
-| **Active Coding Days** | **26 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **0d** |
+| **Yearly Contributions** | **119** | Commits, PRs, issues &amp; code reviews over the last 12 months |
+| **Total Commits Authored** | **87** | Tracked across owned &amp; collaborative repositories |
+| **Active Coding Days** | **27 days** | Peak day: **15 contributions** on `2026-11-03` |
+| **Coding Streaks** | **4d best** | Current active streak: **1d** |
 
 #### ⚡ Latest Commits Across Repositories
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`12e0444`](https://github.com/Bloupartners/Blou-frontend/commit/12e04447e34b8c379ed3d4c44b489a2ef0667919) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Favicons updated to Blou icon set for all apps (admin, driver, landing, partners, webapp). | 2d ago |
+| [`637951f`](https://github.com/Bloupartners/Blou-frontend/commit/637951fdb6f0b9729b6aa28dc6171dbf0aedfed5) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Admin panel theme picker and fleet view page | 1h ago |
+| [`12e0444`](https://github.com/Bloupartners/Blou-frontend/commit/12e04447e34b8c379ed3d4c44b489a2ef0667919) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Favicons updated to Blou icon set for all apps (admin, driver, landing, partners, webapp). | 3d ago |
 | [`5b854c1`](https://github.com/Bloupartners/Blou-frontend/commit/5b854c188b4e2ea960214e7ceb3c45eff5af69e5) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | 4d ago |
 | [`d3ba9e5`](https://github.com/Bloupartners/Blou-frontend/commit/d3ba9e55cf3776224fa7e54c89f79c83d621aea2) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Tiny UI changes | 9d ago |
 | [`02dc6e0`](https://github.com/Bloupartners/Blou-frontend/commit/02dc6e008f499bdd808e7fc0e742ceae0fc65844) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Visual changes | 12d ago |
 | [`69d1526`](https://github.com/Bloupartners/Blou-frontend/commit/69d1526c46db19e88a50526fe283ddb8b0272d5a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Another batch of updates to the icons | 13d ago |
 | [`a8beea0`](https://github.com/Bloupartners/Blou-frontend/commit/a8beea0cf875bfbb0b5f0cdef3e6f3bb418d385b) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini logo update | 13d ago |
 | [`9fc78b9`](https://github.com/Bloupartners/Blou-frontend/commit/9fc78b94e540e5aceda11d6b46394bd566be3d45) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | MOdernizacja strony i podział na mikrofrontendy. Zmiana struktury projektu, aby umożliwić rozwój niezależnych modułów dla różnych części aplikacji (landing, driver, partners, webapp). | 13d ago |
-| [`784d40c`](https://github.com/Bloupartners/Blou-frontend/commit/784d40c56ea9e3565664313b57b098318cfe2f9a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | BIg Ui changes | 13d ago |
 
 </details>
 
@@ -68,12 +68,12 @@
 | Category | Count | Live Breakdown |
 | :--- | :---: | :--- |
 | **Repositories Worked On** | **6** | **2** owned public repos + **4** collaborative/org repos |
-| **Commits Done** | **86** | Live commit count authored by `@bbosinney-coder` |
+| **Commits Done** | **87** | Live commit count authored by `@bbosinney-coder` |
 | **New Projects Started (2026)** | **6** | Repositories initialized &amp; built in 2026 |
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-18 04:18 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-18 12:07 UTC</code></sub>
 
 </details>
 
@@ -93,9 +93,9 @@
 | Rank | Technology | Used Across | Share / Role |
 | :---: | :--- | :---: | :--- |
 | **#1** | **JavaScript** | 4 repos | 1% of repo code |
-| **#2** | **TypeScript** | 3 repos | 26% of repo code |
-| **#3** | **HTML5** | 3 repos | 59% of repo code |
-| **#4** | **CSS3** | 3 repos | 13% of repo code |
+| **#2** | **TypeScript** | 3 repos | 28% of repo code |
+| **#3** | **HTML5** | 3 repos | 58% of repo code |
+| **#4** | **CSS3** | 3 repos | 14% of repo code |
 | **#5** | **Git** | 6 repos | Core version control & CI/CD workflow |
 | **#6** | **GitHub** | 6 repos | Core version control & CI/CD workflow |
 
@@ -150,8 +150,8 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 6h ago | Add files via upload |
-| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **20** | ★ 0 | 2d ago | Favicons updated to Blou icon set for all apps (admin, dr… |
+| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **21** | ★ 0 | 1h ago | Admin panel theme picker and fleet view page |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 7h ago | Add files via upload |
 | [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 7d ago | A demo repository of Iosevka custom building and Github A… |
 | [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 17d ago | feat(frontend): implement szAmmAm design system, landing,… |
 | [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🔹 Maintained | `HTML` | **37** | ★ 0 | 1mo ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
