@@ -43,9 +43,9 @@
 | :--- | :--- | :--- | :--- |
 | [`12e0444`](https://github.com/Bloupartners/Blou-frontend/commit/12e04447e34b8c379ed3d4c44b489a2ef0667919) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Favicons updated to Blou icon set for all apps (admin, driver, landing, partners, webapp). | 2d ago |
 | [`5b854c1`](https://github.com/Bloupartners/Blou-frontend/commit/5b854c188b4e2ea960214e7ceb3c45eff5af69e5) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | 4d ago |
-| [`d3ba9e5`](https://github.com/Bloupartners/Blou-frontend/commit/d3ba9e55cf3776224fa7e54c89f79c83d621aea2) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Tiny UI changes | 8d ago |
+| [`d3ba9e5`](https://github.com/Bloupartners/Blou-frontend/commit/d3ba9e55cf3776224fa7e54c89f79c83d621aea2) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Tiny UI changes | 9d ago |
 | [`02dc6e0`](https://github.com/Bloupartners/Blou-frontend/commit/02dc6e008f499bdd808e7fc0e742ceae0fc65844) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Visual changes | 12d ago |
-| [`69d1526`](https://github.com/Bloupartners/Blou-frontend/commit/69d1526c46db19e88a50526fe283ddb8b0272d5a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Another batch of updates to the icons | 12d ago |
+| [`69d1526`](https://github.com/Bloupartners/Blou-frontend/commit/69d1526c46db19e88a50526fe283ddb8b0272d5a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Another batch of updates to the icons | 13d ago |
 | [`a8beea0`](https://github.com/Bloupartners/Blou-frontend/commit/a8beea0cf875bfbb0b5f0cdef3e6f3bb418d385b) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini logo update | 13d ago |
 | [`9fc78b9`](https://github.com/Bloupartners/Blou-frontend/commit/9fc78b94e540e5aceda11d6b46394bd566be3d45) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | MOdernizacja strony i podział na mikrofrontendy. Zmiana struktury projektu, aby umożliwić rozwój niezależnych modułów dla różnych części aplikacji (landing, driver, partners, webapp). | 13d ago |
 | [`784d40c`](https://github.com/Bloupartners/Blou-frontend/commit/784d40c56ea9e3565664313b57b098318cfe2f9a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | BIg Ui changes | 13d ago |
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-17 21:51 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-18 04:18 UTC</code></sub>
 
 </details>
 
@@ -150,7 +150,7 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 9h ago | Add files via upload |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 6h ago | Add files via upload |
 | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **20** | ★ 0 | 2d ago | Favicons updated to Blou icon set for all apps (admin, dr… |
 | [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 7d ago | A demo repository of Iosevka custom building and Github A… |
 | [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 17d ago | feat(frontend): implement szAmmAm design system, landing,… |
