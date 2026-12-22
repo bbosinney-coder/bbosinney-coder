@@ -41,7 +41,7 @@
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`759b29f`](https://github.com/Bloupartners/Blou-frontend/commit/759b29ffcfeb69507a3ae7a290a7b55002ff2d68) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Theme picker drawer and theme storage implementation | yesterday |
+| [`759b29f`](https://github.com/Bloupartners/Blou-frontend/commit/759b29ffcfeb69507a3ae7a290a7b55002ff2d68) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Theme picker drawer and theme storage implementation | 2d ago |
 | [`7387d6a`](https://github.com/Bloupartners/Blou-frontend/commit/7387d6a19132205f7a17142ac7d71fa652ca301c) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Adding a new feature to the Partner Dashboard that allows users to filter partners based on their status. This includes updates to the PartnerContext and partnerContextCore to manage the filter state, as well as modifications to the PartnerDashboardPage to implement the filtering functionality. Additionally, styles have been updated in partners.css to accommodate the new filter UI elements. | 2d ago |
 | [`01a818c`](https://github.com/Bloupartners/Blou-frontend/commit/01a818cecf831a3eff547e88c7da16b591e41265) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Partner and driver apps favicon and apple touch icon update | 2d ago |
 | [`da13757`](https://github.com/Bloupartners/Blou-frontend/commit/da137575a0093ffd4b466fd459eb47dac0a0e586) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | 2d ago |
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-22 13:37 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-22 22:48 UTC</code></sub>
 
 </details>
 
@@ -150,10 +150,10 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 13h ago | Add files via upload |
-| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **27** | ★ 0 | yesterday | Theme picker drawer and theme storage implementation |
-| [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 11d ago | A demo repository of Iosevka custom building and Github A… |
-| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 21d ago | feat(frontend): implement szAmmAm design system, landing,… |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 9h ago | Add files via upload |
+| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **27** | ★ 0 | 2d ago | Theme picker drawer and theme storage implementation |
+| [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 12d ago | A demo repository of Iosevka custom building and Github A… |
+| [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 22d ago | feat(frontend): implement szAmmAm design system, landing,… |
 | [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🔹 Maintained | `HTML` | **37** | ★ 0 | 1mo ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
 | [**AndriiSynytsia/Merito_Tap**](https://github.com/AndriiSynytsia/Merito_Tap) | 🔹 Maintained | `Java` | **15** | ★ 0 | 1mo ago | Merito_Tap! is an interactive mini-game developed as part… |
 
