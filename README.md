@@ -47,8 +47,8 @@
 | [`da13757`](https://github.com/Bloupartners/Blou-frontend/commit/da137575a0093ffd4b466fd459eb47dac0a0e586) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | 2d ago |
 | [`646b97b`](https://github.com/Bloupartners/Blou-frontend/commit/646b97b10464626ccffde6f00e12f0e4a8d4158a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Landing page and favicon updates | 2d ago |
 | [`8bcb257`](https://github.com/Bloupartners/Blou-frontend/commit/8bcb2570a74a51fd50c77ec21c2d5ad2cbbb622d) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Fav icon update for all apps | 2d ago |
-| [`637951f`](https://github.com/Bloupartners/Blou-frontend/commit/637951fdb6f0b9729b6aa28dc6171dbf0aedfed5) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Admin panel theme picker and fleet view page | 3d ago |
-| [`12e0444`](https://github.com/Bloupartners/Blou-frontend/commit/12e04447e34b8c379ed3d4c44b489a2ef0667919) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Favicons updated to Blou icon set for all apps (admin, driver, landing, partners, webapp). | 6d ago |
+| [`637951f`](https://github.com/Bloupartners/Blou-frontend/commit/637951fdb6f0b9729b6aa28dc6171dbf0aedfed5) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Admin panel theme picker and fleet view page | 4d ago |
+| [`12e0444`](https://github.com/Bloupartners/Blou-frontend/commit/12e04447e34b8c379ed3d4c44b489a2ef0667919) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Favicons updated to Blou icon set for all apps (admin, driver, landing, partners, webapp). | 7d ago |
 
 </details>
 
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-22 00:08 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-22 13:37 UTC</code></sub>
 
 </details>
 
@@ -150,7 +150,7 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 9h ago | Add files via upload |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 13h ago | Add files via upload |
 | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **27** | ★ 0 | yesterday | Theme picker drawer and theme storage implementation |
 | [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 11d ago | A demo repository of Iosevka custom building and Github A… |
 | [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 21d ago | feat(frontend): implement szAmmAm design system, landing,… |
