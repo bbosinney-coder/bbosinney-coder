@@ -35,7 +35,7 @@
 | **Yearly Contributions** | **126** | Commits, PRs, issues &amp; code reviews over the last 12 months |
 | **Total Commits Authored** | **94** | Tracked across owned &amp; collaborative repositories |
 | **Active Coding Days** | **29 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **1d** |
+| **Coding Streaks** | **4d best** | Current active streak: **0d** |
 
 #### ⚡ Latest Commits Across Repositories
 
@@ -43,11 +43,11 @@
 | :--- | :--- | :--- | :--- |
 | [`be1d244`](https://github.com/Bloupartners/Blou-frontend/commit/be1d2443a6d83b744b578b9791c22659f1b62661) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Added Google OAuth support for the landing page, allowing users to sign in with their Google accounts. Implemented driver access synchronization across admin, driver, and partner interfaces. Updated UI components and styles for a consistent user experience. Added new utility functions for handling Google authentication and driver access management. | yesterday |
 | [`759b29f`](https://github.com/Bloupartners/Blou-frontend/commit/759b29ffcfeb69507a3ae7a290a7b55002ff2d68) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Theme picker drawer and theme storage implementation | 4d ago |
-| [`7387d6a`](https://github.com/Bloupartners/Blou-frontend/commit/7387d6a19132205f7a17142ac7d71fa652ca301c) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Adding a new feature to the Partner Dashboard that allows users to filter partners based on their status. This includes updates to the PartnerContext and partnerContextCore to manage the filter state, as well as modifications to the PartnerDashboardPage to implement the filtering functionality. Additionally, styles have been updated in partners.css to accommodate the new filter UI elements. | 4d ago |
-| [`01a818c`](https://github.com/Bloupartners/Blou-frontend/commit/01a818cecf831a3eff547e88c7da16b591e41265) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Partner and driver apps favicon and apple touch icon update | 4d ago |
-| [`da13757`](https://github.com/Bloupartners/Blou-frontend/commit/da137575a0093ffd4b466fd459eb47dac0a0e586) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | 4d ago |
-| [`646b97b`](https://github.com/Bloupartners/Blou-frontend/commit/646b97b10464626ccffde6f00e12f0e4a8d4158a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Landing page and favicon updates | 4d ago |
-| [`8bcb257`](https://github.com/Bloupartners/Blou-frontend/commit/8bcb2570a74a51fd50c77ec21c2d5ad2cbbb622d) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Fav icon update for all apps | 4d ago |
+| [`7387d6a`](https://github.com/Bloupartners/Blou-frontend/commit/7387d6a19132205f7a17142ac7d71fa652ca301c) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Adding a new feature to the Partner Dashboard that allows users to filter partners based on their status. This includes updates to the PartnerContext and partnerContextCore to manage the filter state, as well as modifications to the PartnerDashboardPage to implement the filtering functionality. Additionally, styles have been updated in partners.css to accommodate the new filter UI elements. | 5d ago |
+| [`01a818c`](https://github.com/Bloupartners/Blou-frontend/commit/01a818cecf831a3eff547e88c7da16b591e41265) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Partner and driver apps favicon and apple touch icon update | 5d ago |
+| [`da13757`](https://github.com/Bloupartners/Blou-frontend/commit/da137575a0093ffd4b466fd459eb47dac0a0e586) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | 5d ago |
+| [`646b97b`](https://github.com/Bloupartners/Blou-frontend/commit/646b97b10464626ccffde6f00e12f0e4a8d4158a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Landing page and favicon updates | 5d ago |
+| [`8bcb257`](https://github.com/Bloupartners/Blou-frontend/commit/8bcb2570a74a51fd50c77ec21c2d5ad2cbbb622d) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Fav icon update for all apps | 5d ago |
 | [`637951f`](https://github.com/Bloupartners/Blou-frontend/commit/637951fdb6f0b9729b6aa28dc6171dbf0aedfed5) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Admin panel theme picker and fleet view page | 6d ago |
 
 </details>
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-24 22:33 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-25 04:56 UTC</code></sub>
 
 </details>
 
@@ -150,7 +150,7 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 9h ago | Add files via upload |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 6h ago | Add files via upload |
 | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **28** | ★ 0 | yesterday | Added Google OAuth support for the landing page, allowing… |
 | [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 14d ago | A demo repository of Iosevka custom building and Github A… |
 | [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🟣 Active | `TypeScript` | **6** | ★ 0 | 24d ago | feat(frontend): implement szAmmAm design system, landing,… |
