@@ -35,7 +35,7 @@
 | **Yearly Contributions** | **129** | Commits, PRs, issues &amp; code reviews over the last 12 months |
 | **Total Commits Authored** | **96** | Tracked across owned &amp; collaborative repositories |
 | **Active Coding Days** | **30 days** | Peak day: **15 contributions** on `2026-11-03` |
-| **Coding Streaks** | **4d best** | Current active streak: **1d** |
+| **Coding Streaks** | **4d best** | Current active streak: **0d** |
 
 #### ⚡ Latest Commits Across Repositories
 
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2026-12-30 23:48 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2026-12-31 05:21 UTC</code></sub>
 
 </details>
 
@@ -150,7 +150,7 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 10h ago | Add files via upload |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 5h ago | Add files via upload |
 | [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | 🟣 Active | `Code` | **2** | ★ 0 | yesterday | Learning how to code in Blood |
 | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **28** | ★ 0 | 7d ago | Added Google OAuth support for the landing page, allowing… |
 | [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 20d ago | A demo repository of Iosevka custom building and Github A… |
