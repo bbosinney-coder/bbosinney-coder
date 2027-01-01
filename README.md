@@ -41,9 +41,9 @@
 
 | Commit | Repository | Summary | When |
 | :--- | :--- | :--- | :--- |
-| [`68219ac`](https://github.com/bbosinney-coder/Learning_blood/commit/68219acd2407af2393b3baa768373562015b9432) | [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | Add README with launch instructions | 2d ago |
-| [`ef6721a`](https://github.com/bbosinney-coder/Learning_blood/commit/ef6721af402b922bb5ffbaad37b7b25e4a6e6abe) | [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | Initial commit: native Windows Notepad app in Blood | 2d ago |
-| [`be1d244`](https://github.com/Bloupartners/Blou-frontend/commit/be1d2443a6d83b744b578b9791c22659f1b62661) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Added Google OAuth support for the landing page, allowing users to sign in with their Google accounts. Implemented driver access synchronization across admin, driver, and partner interfaces. Updated UI components and styles for a consistent user experience. Added new utility functions for handling Google authentication and driver access management. | 8d ago |
+| [`68219ac`](https://github.com/bbosinney-coder/Learning_blood/commit/68219acd2407af2393b3baa768373562015b9432) | [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | Add README with launch instructions | 3d ago |
+| [`ef6721a`](https://github.com/bbosinney-coder/Learning_blood/commit/ef6721af402b922bb5ffbaad37b7b25e4a6e6abe) | [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | Initial commit: native Windows Notepad app in Blood | 3d ago |
+| [`be1d244`](https://github.com/Bloupartners/Blou-frontend/commit/be1d2443a6d83b744b578b9791c22659f1b62661) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Added Google OAuth support for the landing page, allowing users to sign in with their Google accounts. Implemented driver access synchronization across admin, driver, and partner interfaces. Updated UI components and styles for a consistent user experience. Added new utility functions for handling Google authentication and driver access management. | 9d ago |
 | [`759b29f`](https://github.com/Bloupartners/Blou-frontend/commit/759b29ffcfeb69507a3ae7a290a7b55002ff2d68) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Theme picker drawer and theme storage implementation | 11d ago |
 | [`7387d6a`](https://github.com/Bloupartners/Blou-frontend/commit/7387d6a19132205f7a17142ac7d71fa652ca301c) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Adding a new feature to the Partner Dashboard that allows users to filter partners based on their status. This includes updates to the PartnerContext and partnerContextCore to manage the filter state, as well as modifications to the PartnerDashboardPage to implement the filtering functionality. Additionally, styles have been updated in partners.css to accommodate the new filter UI elements. | 12d ago |
 | [`01a818c`](https://github.com/Bloupartners/Blou-frontend/commit/01a818cecf831a3eff547e88c7da16b591e41265) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Partner and driver apps favicon and apple touch icon update | 12d ago |
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2027-01-01 05:43 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2027-01-01 14:38 UTC</code></sub>
 
 </details>
 
@@ -150,9 +150,9 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 6h ago | Add files via upload |
-| [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | 🟣 Active | `Code` | **2** | ★ 0 | 2d ago | Learning how to code in Blood |
-| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **28** | ★ 0 | 8d ago | Added Google OAuth support for the landing page, allowing… |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 8h ago | Add files via upload |
+| [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | 🟣 Active | `Code` | **2** | ★ 0 | 3d ago | Learning how to code in Blood |
+| [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **28** | ★ 0 | 9d ago | Added Google OAuth support for the landing page, allowing… |
 | [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 21d ago | A demo repository of Iosevka custom building and Github A… |
 | [**Bloupartners/my-monorepo**](https://github.com/Bloupartners/my-monorepo) | 🔹 Maintained | `TypeScript` | **6** | ★ 0 | 1mo ago | feat(frontend): implement szAmmAm design system, landing,… |
 | [**AndriiSynytsia/MI-Wardrobe**](https://github.com/AndriiSynytsia/MI-Wardrobe) | 🔹 Maintained | `HTML` | **37** | ★ 0 | 1mo ago | Redesign Mi Wardrobe: 3D z-fighting fix, bilingual EN/PL… |
