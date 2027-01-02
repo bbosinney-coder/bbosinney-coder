@@ -45,8 +45,8 @@
 | [`ef6721a`](https://github.com/bbosinney-coder/Learning_blood/commit/ef6721af402b922bb5ffbaad37b7b25e4a6e6abe) | [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | Initial commit: native Windows Notepad app in Blood | 3d ago |
 | [`be1d244`](https://github.com/Bloupartners/Blou-frontend/commit/be1d2443a6d83b744b578b9791c22659f1b62661) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Added Google OAuth support for the landing page, allowing users to sign in with their Google accounts. Implemented driver access synchronization across admin, driver, and partner interfaces. Updated UI components and styles for a consistent user experience. Added new utility functions for handling Google authentication and driver access management. | 9d ago |
 | [`759b29f`](https://github.com/Bloupartners/Blou-frontend/commit/759b29ffcfeb69507a3ae7a290a7b55002ff2d68) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Theme picker drawer and theme storage implementation | 12d ago |
-| [`7387d6a`](https://github.com/Bloupartners/Blou-frontend/commit/7387d6a19132205f7a17142ac7d71fa652ca301c) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Adding a new feature to the Partner Dashboard that allows users to filter partners based on their status. This includes updates to the PartnerContext and partnerContextCore to manage the filter state, as well as modifications to the PartnerDashboardPage to implement the filtering functionality. Additionally, styles have been updated in partners.css to accommodate the new filter UI elements. | 12d ago |
-| [`01a818c`](https://github.com/Bloupartners/Blou-frontend/commit/01a818cecf831a3eff547e88c7da16b591e41265) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Partner and driver apps favicon and apple touch icon update | 12d ago |
+| [`7387d6a`](https://github.com/Bloupartners/Blou-frontend/commit/7387d6a19132205f7a17142ac7d71fa652ca301c) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Adding a new feature to the Partner Dashboard that allows users to filter partners based on their status. This includes updates to the PartnerContext and partnerContextCore to manage the filter state, as well as modifications to the PartnerDashboardPage to implement the filtering functionality. Additionally, styles have been updated in partners.css to accommodate the new filter UI elements. | 13d ago |
+| [`01a818c`](https://github.com/Bloupartners/Blou-frontend/commit/01a818cecf831a3eff547e88c7da16b591e41265) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Partner and driver apps favicon and apple touch icon update | 13d ago |
 | [`da13757`](https://github.com/Bloupartners/Blou-frontend/commit/da137575a0093ffd4b466fd459eb47dac0a0e586) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Mini changes | 13d ago |
 | [`646b97b`](https://github.com/Bloupartners/Blou-frontend/commit/646b97b10464626ccffde6f00e12f0e4a8d4158a) | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | Landing page and favicon updates | 13d ago |
 
@@ -73,7 +73,7 @@
 | **Pull Requests Opened** | **12** | Merged &amp; active pull requests across projects |
 | **Stars &amp; Followers** | **★ 0 · 👥 3** | Community reach on GitHub |
 
-<sub>🔄 Auto-synced: <code>2027-01-01 23:19 UTC</code></sub>
+<sub>🔄 Auto-synced: <code>2027-01-02 05:09 UTC</code></sub>
 
 </details>
 
@@ -150,7 +150,7 @@
 
 | Repository | Status | Stack | Commits | Stars | Updated | Latest Focus / Description |
 | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 8h ago | Add files via upload |
+| [**bbosinney-coder/bbosinney-coder**](https://github.com/bbosinney-coder/bbosinney-coder) | 🟣 Active | `JavaScript` | **8** | ★ 0 | 5h ago | Add files via upload |
 | [**bbosinney-coder/Learning_blood**](https://github.com/bbosinney-coder/Learning_blood) | 🟣 Active | `Code` | **2** | ★ 0 | 3d ago | Learning how to code in Blood |
 | [**Bloupartners/Blou-frontend**](https://github.com/Bloupartners/Blou-frontend) | 🟣 Active | `TypeScript` | **28** | ★ 0 | 9d ago | Added Google OAuth support for the landing page, allowing… |
 | [**bbosinney-coder/iosevka-custom-build-demo**](https://github.com/bbosinney-coder/iosevka-custom-build-demo) | 🟣 Active | `JavaScript` | **—** | ★ 0 | 22d ago | A demo repository of Iosevka custom building and Github A… |
